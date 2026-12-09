@@ -3,3 +3,9 @@ node_modules/
 postman/_old_copies/
 reports/logs/*.log
 reports/*.json
+
+# Playwright
+.env
+test-results/
+playwright-report/
+blob-report/
