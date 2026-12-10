@@ -7,3 +7,6 @@ node_modules/
 .env
 .DS_Store
 /evidence/
+postman/_old_copies/
+reports/logs/*.log
+reports/*.json
