@@ -1,5 +1,12 @@
-.DS_Store
 node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+.env
+.DS_Store
+/evidence/
 postman/_old_copies/
 reports/logs/*.log
 reports/*.json

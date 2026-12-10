@@ -1,0 +1,1735 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: k6/tests/k6_load_test.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 50 max VUs, 8m30s max duration (incl. graceful stop):
+              * default: Up to 50 looping VUs for 8m0s over 3 stages (gracefulRampDown: 30s, gracefulStop: 30s)
+
+
+running (0m01.0s), 01/50 VUs, 0 complete and 0 interrupted iterations
+default   [   0% ] 01/50 VUs  0m01.0s/8m00.0s
+
+running (0m02.0s), 01/50 VUs, 0 complete and 0 interrupted iterations
+default   [   0% ] 01/50 VUs  0m02.0s/8m00.0s
+
+running (0m03.0s), 01/50 VUs, 0 complete and 0 interrupted iterations
+default   [   1% ] 01/50 VUs  0m03.0s/8m00.0s
+
+running (0m04.0s), 01/50 VUs, 0 complete and 0 interrupted iterations
+default   [   1% ] 01/50 VUs  0m04.0s/8m00.0s
+
+running (0m05.0s), 01/50 VUs, 0 complete and 0 interrupted iterations
+default   [   1% ] 01/50 VUs  0m05.0s/8m00.0s
+
+running (0m06.0s), 01/50 VUs, 0 complete and 0 interrupted iterations
+default   [   1% ] 01/50 VUs  0m06.0s/8m00.0s
+
+running (0m07.0s), 02/50 VUs, 1 complete and 0 interrupted iterations
+default   [   1% ] 02/50 VUs  0m07.0s/8m00.0s
+
+running (0m08.0s), 02/50 VUs, 1 complete and 0 interrupted iterations
+default   [   2% ] 02/50 VUs  0m08.0s/8m00.0s
+
+running (0m09.0s), 02/50 VUs, 1 complete and 0 interrupted iterations
+default   [   2% ] 02/50 VUs  0m09.0s/8m00.0s
+
+running (0m10.0s), 02/50 VUs, 1 complete and 0 interrupted iterations
+default   [   2% ] 02/50 VUs  0m10.0s/8m00.0s
+
+running (0m11.0s), 02/50 VUs, 1 complete and 0 interrupted iterations
+default   [   2% ] 02/50 VUs  0m11.0s/8m00.0s
+
+running (0m12.0s), 02/50 VUs, 1 complete and 0 interrupted iterations
+default   [   2% ] 02/50 VUs  0m12.0s/8m00.0s
+
+running (0m13.0s), 03/50 VUs, 1 complete and 0 interrupted iterations
+default   [   3% ] 03/50 VUs  0m13.0s/8m00.0s
+
+running (0m14.0s), 03/50 VUs, 1 complete and 0 interrupted iterations
+default   [   3% ] 03/50 VUs  0m14.0s/8m00.0s
+
+running (0m15.0s), 03/50 VUs, 1 complete and 0 interrupted iterations
+default   [   3% ] 03/50 VUs  0m15.0s/8m00.0s
+
+running (0m16.0s), 03/50 VUs, 1 complete and 0 interrupted iterations
+default   [   3% ] 03/50 VUs  0m16.0s/8m00.0s
+
+running (0m17.0s), 03/50 VUs, 1 complete and 0 interrupted iterations
+default   [   4% ] 03/50 VUs  0m17.0s/8m00.0s
+
+running (0m18.0s), 03/50 VUs, 3 complete and 0 interrupted iterations
+default   [   4% ] 03/50 VUs  0m18.0s/8m00.0s
+
+running (0m19.0s), 04/50 VUs, 3 complete and 0 interrupted iterations
+default   [   4% ] 04/50 VUs  0m19.0s/8m00.0s
+
+running (0m20.0s), 04/50 VUs, 3 complete and 0 interrupted iterations
+default   [   4% ] 04/50 VUs  0m20.0s/8m00.0s
+
+running (0m21.0s), 04/50 VUs, 3 complete and 0 interrupted iterations
+default   [   4% ] 04/50 VUs  0m21.0s/8m00.0s
+
+running (0m22.0s), 04/50 VUs, 3 complete and 0 interrupted iterations
+default   [   5% ] 04/50 VUs  0m22.0s/8m00.0s
+
+running (0m23.0s), 04/50 VUs, 3 complete and 0 interrupted iterations
+default   [   5% ] 04/50 VUs  0m23.0s/8m00.0s
+
+running (0m24.0s), 04/50 VUs, 3 complete and 0 interrupted iterations
+default   [   5% ] 04/50 VUs  0m24.0s/8m00.0s
+
+running (0m25.0s), 04/50 VUs, 3 complete and 0 interrupted iterations
+default   [   5% ] 04/50 VUs  0m25.0s/8m00.0s
+
+running (0m26.0s), 05/50 VUs, 3 complete and 0 interrupted iterations
+default   [   5% ] 05/50 VUs  0m26.0s/8m00.0s
+
+running (0m27.0s), 05/50 VUs, 3 complete and 0 interrupted iterations
+default   [   6% ] 05/50 VUs  0m27.0s/8m00.0s
+
+running (0m28.0s), 05/50 VUs, 3 complete and 0 interrupted iterations
+default   [   6% ] 05/50 VUs  0m28.0s/8m00.0s
+
+running (0m29.0s), 05/50 VUs, 3 complete and 0 interrupted iterations
+default   [   6% ] 05/50 VUs  0m29.0s/8m00.0s
+
+running (0m30.0s), 05/50 VUs, 3 complete and 0 interrupted iterations
+default   [   6% ] 05/50 VUs  0m30.0s/8m00.0s
+
+running (0m31.0s), 05/50 VUs, 3 complete and 0 interrupted iterations
+default   [   6% ] 05/50 VUs  0m31.0s/8m00.0s
+
+running (0m32.0s), 06/50 VUs, 4 complete and 0 interrupted iterations
+default   [   7% ] 06/50 VUs  0m32.0s/8m00.0s
+
+running (0m33.0s), 06/50 VUs, 4 complete and 0 interrupted iterations
+default   [   7% ] 06/50 VUs  0m33.0s/8m00.0s
+
+running (0m34.0s), 06/50 VUs, 5 complete and 0 interrupted iterations
+default   [   7% ] 06/50 VUs  0m34.0s/8m00.0s
+
+running (0m35.0s), 06/50 VUs, 5 complete and 0 interrupted iterations
+default   [   7% ] 06/50 VUs  0m35.0s/8m00.0s
+
+running (0m36.0s), 06/50 VUs, 5 complete and 0 interrupted iterations
+default   [   7% ] 06/50 VUs  0m36.0s/8m00.0s
+
+running (0m37.0s), 06/50 VUs, 5 complete and 0 interrupted iterations
+default   [   8% ] 06/50 VUs  0m37.0s/8m00.0s
+
+running (0m38.0s), 07/50 VUs, 5 complete and 0 interrupted iterations
+default   [   8% ] 07/50 VUs  0m38.0s/8m00.0s
+
+running (0m39.0s), 07/50 VUs, 7 complete and 0 interrupted iterations
+default   [   8% ] 07/50 VUs  0m39.0s/8m00.0s
+
+running (0m40.0s), 07/50 VUs, 7 complete and 0 interrupted iterations
+default   [   8% ] 07/50 VUs  0m40.0s/8m00.0s
+
+running (0m41.0s), 07/50 VUs, 7 complete and 0 interrupted iterations
+default   [   9% ] 07/50 VUs  0m41.0s/8m00.0s
+
+running (0m42.0s), 07/50 VUs, 7 complete and 0 interrupted iterations
+default   [   9% ] 07/50 VUs  0m42.0s/8m00.0s
+
+running (0m43.0s), 07/50 VUs, 7 complete and 0 interrupted iterations
+default   [   9% ] 07/50 VUs  0m43.0s/8m00.0s
+
+running (0m44.0s), 07/50 VUs, 7 complete and 0 interrupted iterations
+default   [   9% ] 07/50 VUs  0m44.0s/8m00.0s
+
+running (0m45.0s), 08/50 VUs, 8 complete and 0 interrupted iterations
+default   [   9% ] 08/50 VUs  0m45.0s/8m00.0s
+
+running (0m46.0s), 08/50 VUs, 8 complete and 0 interrupted iterations
+default   [  10% ] 08/50 VUs  0m46.0s/8m00.0s
+
+running (0m47.0s), 08/50 VUs, 8 complete and 0 interrupted iterations
+default   [  10% ] 08/50 VUs  0m47.0s/8m00.0s
+
+running (0m48.0s), 08/50 VUs, 8 complete and 0 interrupted iterations
+default   [  10% ] 08/50 VUs  0m48.0s/8m00.0s
+
+running (0m49.0s), 08/50 VUs, 8 complete and 0 interrupted iterations
+default   [  10% ] 08/50 VUs  0m49.0s/8m00.0s
+
+running (0m50.0s), 08/50 VUs, 8 complete and 0 interrupted iterations
+default   [  10% ] 08/50 VUs  0m50.0s/8m00.0s
+
+running (0m51.0s), 09/50 VUs, 8 complete and 0 interrupted iterations
+default   [  11% ] 09/50 VUs  0m51.0s/8m00.0s
+
+running (0m52.0s), 09/50 VUs, 8 complete and 0 interrupted iterations
+default   [  11% ] 09/50 VUs  0m52.0s/8m00.0s
+
+running (0m53.0s), 09/50 VUs, 8 complete and 0 interrupted iterations
+default   [  11% ] 09/50 VUs  0m53.0s/8m00.0s
+
+running (0m54.0s), 09/50 VUs, 8 complete and 0 interrupted iterations
+default   [  11% ] 09/50 VUs  0m54.0s/8m00.0s
+
+running (0m55.0s), 09/50 VUs, 8 complete and 0 interrupted iterations
+default   [  11% ] 09/50 VUs  0m55.0s/8m00.0s
+
+running (0m56.0s), 09/50 VUs, 9 complete and 0 interrupted iterations
+default   [  12% ] 09/50 VUs  0m56.0s/8m00.0s
+
+running (0m57.0s), 10/50 VUs, 10 complete and 0 interrupted iterations
+default   [  12% ] 10/50 VUs  0m57.0s/8m00.0s
+
+running (0m58.0s), 10/50 VUs, 11 complete and 0 interrupted iterations
+default   [  12% ] 10/50 VUs  0m58.0s/8m00.0s
+
+running (0m59.0s), 10/50 VUs, 11 complete and 0 interrupted iterations
+default   [  12% ] 10/50 VUs  0m59.0s/8m00.0s
+
+running (1m00.0s), 10/50 VUs, 11 complete and 0 interrupted iterations
+default   [  12% ] 10/50 VUs  1m00.0s/8m00.0s
+
+running (1m01.0s), 10/50 VUs, 11 complete and 0 interrupted iterations
+default   [  13% ] 10/50 VUs  1m01.0s/8m00.0s
+
+running (1m02.0s), 10/50 VUs, 11 complete and 0 interrupted iterations
+default   [  13% ] 10/50 VUs  1m02.0s/8m00.0s
+
+running (1m03.0s), 10/50 VUs, 12 complete and 0 interrupted iterations
+default   [  13% ] 10/50 VUs  1m03.0s/8m00.0s
+
+running (1m04.0s), 11/50 VUs, 12 complete and 0 interrupted iterations
+default   [  13% ] 11/50 VUs  1m04.0s/8m00.0s
+
+running (1m05.0s), 11/50 VUs, 13 complete and 0 interrupted iterations
+default   [  14% ] 11/50 VUs  1m05.0s/8m00.0s
+
+running (1m06.0s), 11/50 VUs, 13 complete and 0 interrupted iterations
+default   [  14% ] 11/50 VUs  1m06.0s/8m00.0s
+
+running (1m07.0s), 11/50 VUs, 15 complete and 0 interrupted iterations
+default   [  14% ] 11/50 VUs  1m07.0s/8m00.0s
+
+running (1m08.0s), 11/50 VUs, 15 complete and 0 interrupted iterations
+default   [  14% ] 11/50 VUs  1m08.0s/8m00.0s
+
+running (1m09.0s), 11/50 VUs, 15 complete and 0 interrupted iterations
+default   [  14% ] 11/50 VUs  1m09.0s/8m00.0s
+
+running (1m10.0s), 12/50 VUs, 15 complete and 0 interrupted iterations
+default   [  15% ] 12/50 VUs  1m10.0s/8m00.0s
+
+running (1m11.0s), 12/50 VUs, 15 complete and 0 interrupted iterations
+default   [  15% ] 12/50 VUs  1m11.0s/8m00.0s
+
+running (1m12.0s), 12/50 VUs, 15 complete and 0 interrupted iterations
+default   [  15% ] 12/50 VUs  1m12.0s/8m00.0s
+
+running (1m13.0s), 12/50 VUs, 15 complete and 0 interrupted iterations
+default   [  15% ] 12/50 VUs  1m13.0s/8m00.0s
+
+running (1m14.0s), 12/50 VUs, 15 complete and 0 interrupted iterations
+default   [  15% ] 12/50 VUs  1m14.0s/8m00.0s
+
+running (1m15.0s), 12/50 VUs, 15 complete and 0 interrupted iterations
+default   [  16% ] 12/50 VUs  1m15.0s/8m00.0s
+
+running (1m16.0s), 13/50 VUs, 15 complete and 0 interrupted iterations
+default   [  16% ] 13/50 VUs  1m16.0s/8m00.0s
+
+running (1m17.0s), 13/50 VUs, 16 complete and 0 interrupted iterations
+default   [  16% ] 13/50 VUs  1m17.0s/8m00.0s
+
+running (1m18.0s), 13/50 VUs, 16 complete and 0 interrupted iterations
+default   [  16% ] 13/50 VUs  1m18.0s/8m00.0s
+
+running (1m19.0s), 13/50 VUs, 16 complete and 0 interrupted iterations
+default   [  16% ] 13/50 VUs  1m19.0s/8m00.0s
+
+running (1m20.0s), 13/50 VUs, 17 complete and 0 interrupted iterations
+default   [  17% ] 13/50 VUs  1m20.0s/8m00.0s
+
+running (1m21.0s), 13/50 VUs, 17 complete and 0 interrupted iterations
+default   [  17% ] 13/50 VUs  1m21.0s/8m00.0s
+
+running (1m22.0s), 13/50 VUs, 17 complete and 0 interrupted iterations
+default   [  17% ] 13/50 VUs  1m22.0s/8m00.0s
+
+running (1m23.0s), 14/50 VUs, 17 complete and 0 interrupted iterations
+default   [  17% ] 14/50 VUs  1m23.0s/8m00.0s
+
+running (1m24.0s), 14/50 VUs, 17 complete and 0 interrupted iterations
+default   [  17% ] 14/50 VUs  1m24.0s/8m00.0s
+
+running (1m25.0s), 14/50 VUs, 17 complete and 0 interrupted iterations
+default   [  18% ] 14/50 VUs  1m25.0s/8m00.0s
+
+running (1m26.0s), 14/50 VUs, 17 complete and 0 interrupted iterations
+default   [  18% ] 14/50 VUs  1m26.0s/8m00.0s
+
+running (1m27.0s), 14/50 VUs, 17 complete and 0 interrupted iterations
+default   [  18% ] 14/50 VUs  1m27.0s/8m00.0s
+
+running (1m28.0s), 14/50 VUs, 17 complete and 0 interrupted iterations
+default   [  18% ] 14/50 VUs  1m28.0s/8m00.0s
+
+running (1m29.0s), 15/50 VUs, 18 complete and 0 interrupted iterations
+default   [  19% ] 15/50 VUs  1m29.0s/8m00.0s
+
+running (1m30.0s), 15/50 VUs, 18 complete and 0 interrupted iterations
+default   [  19% ] 15/50 VUs  1m30.0s/8m00.0s
+
+running (1m31.0s), 15/50 VUs, 18 complete and 0 interrupted iterations
+default   [  19% ] 15/50 VUs  1m31.0s/8m00.0s
+
+running (1m32.0s), 15/50 VUs, 18 complete and 0 interrupted iterations
+default   [  19% ] 15/50 VUs  1m32.0s/8m00.0s
+
+running (1m33.0s), 15/50 VUs, 18 complete and 0 interrupted iterations
+default   [  19% ] 15/50 VUs  1m33.0s/8m00.0s
+
+running (1m34.0s), 15/50 VUs, 18 complete and 0 interrupted iterations
+default   [  20% ] 15/50 VUs  1m34.0s/8m00.0s
+
+running (1m35.0s), 16/50 VUs, 18 complete and 0 interrupted iterations
+default   [  20% ] 16/50 VUs  1m35.0s/8m00.0s
+
+running (1m36.0s), 16/50 VUs, 18 complete and 0 interrupted iterations
+default   [  20% ] 16/50 VUs  1m36.0s/8m00.0s
+
+running (1m37.0s), 16/50 VUs, 18 complete and 0 interrupted iterations
+default   [  20% ] 16/50 VUs  1m37.0s/8m00.0s
+
+running (1m38.0s), 16/50 VUs, 18 complete and 0 interrupted iterations
+default   [  20% ] 16/50 VUs  1m38.0s/8m00.0s
+
+running (1m39.0s), 16/50 VUs, 18 complete and 0 interrupted iterations
+default   [  21% ] 16/50 VUs  1m39.0s/8m00.0s
+
+running (1m40.0s), 16/50 VUs, 18 complete and 0 interrupted iterations
+default   [  21% ] 16/50 VUs  1m40.0s/8m00.0s
+
+running (1m41.0s), 16/50 VUs, 18 complete and 0 interrupted iterations
+default   [  21% ] 16/50 VUs  1m41.0s/8m00.0s
+
+running (1m42.0s), 17/50 VUs, 18 complete and 0 interrupted iterations
+default   [  21% ] 17/50 VUs  1m42.0s/8m00.0s
+
+running (1m43.0s), 17/50 VUs, 18 complete and 0 interrupted iterations
+default   [  21% ] 17/50 VUs  1m43.0s/8m00.0s
+
+running (1m44.0s), 17/50 VUs, 18 complete and 0 interrupted iterations
+default   [  22% ] 17/50 VUs  1m44.0s/8m00.0s
+
+running (1m45.0s), 17/50 VUs, 18 complete and 0 interrupted iterations
+default   [  22% ] 17/50 VUs  1m45.0s/8m00.0s
+
+running (1m46.0s), 17/50 VUs, 18 complete and 0 interrupted iterations
+default   [  22% ] 17/50 VUs  1m46.0s/8m00.0s
+
+running (1m47.0s), 17/50 VUs, 19 complete and 0 interrupted iterations
+default   [  22% ] 17/50 VUs  1m47.0s/8m00.0s
+
+running (1m48.0s), 18/50 VUs, 19 complete and 0 interrupted iterations
+default   [  22% ] 18/50 VUs  1m48.0s/8m00.0s
+
+running (1m49.0s), 18/50 VUs, 19 complete and 0 interrupted iterations
+default   [  23% ] 18/50 VUs  1m49.0s/8m00.0s
+
+running (1m50.0s), 18/50 VUs, 20 complete and 0 interrupted iterations
+default   [  23% ] 18/50 VUs  1m50.0s/8m00.0s
+
+running (1m51.0s), 18/50 VUs, 20 complete and 0 interrupted iterations
+default   [  23% ] 18/50 VUs  1m51.0s/8m00.0s
+
+running (1m52.0s), 18/50 VUs, 21 complete and 0 interrupted iterations
+default   [  23% ] 18/50 VUs  1m52.0s/8m00.0s
+
+running (1m53.0s), 18/50 VUs, 21 complete and 0 interrupted iterations
+default   [  24% ] 18/50 VUs  1m53.0s/8m00.0s
+
+running (1m54.0s), 19/50 VUs, 22 complete and 0 interrupted iterations
+default   [  24% ] 19/50 VUs  1m54.0s/8m00.0s
+
+running (1m55.0s), 19/50 VUs, 22 complete and 0 interrupted iterations
+default   [  24% ] 19/50 VUs  1m55.0s/8m00.0s
+
+running (1m56.0s), 19/50 VUs, 22 complete and 0 interrupted iterations
+default   [  24% ] 19/50 VUs  1m56.0s/8m00.0s
+
+running (1m57.0s), 19/50 VUs, 23 complete and 0 interrupted iterations
+default   [  24% ] 19/50 VUs  1m57.0s/8m00.0s
+
+running (1m58.0s), 19/50 VUs, 24 complete and 0 interrupted iterations
+default   [  25% ] 19/50 VUs  1m58.0s/8m00.0s
+
+running (1m59.0s), 19/50 VUs, 26 complete and 0 interrupted iterations
+default   [  25% ] 19/50 VUs  1m59.0s/8m00.0s
+
+running (2m00.0s), 19/50 VUs, 27 complete and 0 interrupted iterations
+default   [  25% ] 19/50 VUs  2m00.0s/8m00.0s
+
+running (2m01.0s), 20/50 VUs, 27 complete and 0 interrupted iterations
+default   [  25% ] 20/50 VUs  2m01.0s/8m00.0s
+
+running (2m02.0s), 20/50 VUs, 27 complete and 0 interrupted iterations
+default   [  25% ] 20/50 VUs  2m02.0s/8m00.0s
+
+running (2m03.0s), 20/50 VUs, 27 complete and 0 interrupted iterations
+default   [  26% ] 20/50 VUs  2m03.0s/8m00.0s
+
+running (2m04.0s), 20/50 VUs, 27 complete and 0 interrupted iterations
+default   [  26% ] 20/50 VUs  2m04.0s/8m00.0s
+
+running (2m05.0s), 20/50 VUs, 27 complete and 0 interrupted iterations
+default   [  26% ] 20/50 VUs  2m05.0s/8m00.0s
+
+running (2m06.0s), 20/50 VUs, 27 complete and 0 interrupted iterations
+default   [  26% ] 20/50 VUs  2m06.0s/8m00.0s
+
+running (2m07.0s), 20/50 VUs, 27 complete and 0 interrupted iterations
+default   [  26% ] 20/50 VUs  2m07.0s/8m00.0s
+
+running (2m08.0s), 20/50 VUs, 27 complete and 0 interrupted iterations
+default   [  27% ] 20/50 VUs  2m08.0s/8m00.0s
+
+running (2m09.0s), 20/50 VUs, 27 complete and 0 interrupted iterations
+default   [  27% ] 20/50 VUs  2m09.0s/8m00.0s
+
+running (2m10.0s), 20/50 VUs, 27 complete and 0 interrupted iterations
+default   [  27% ] 20/50 VUs  2m10.0s/8m00.0s
+
+running (2m11.0s), 21/50 VUs, 27 complete and 0 interrupted iterations
+default   [  27% ] 21/50 VUs  2m11.0s/8m00.0s
+
+running (2m12.0s), 21/50 VUs, 27 complete and 0 interrupted iterations
+default   [  27% ] 21/50 VUs  2m12.0s/8m00.0s
+
+running (2m13.0s), 21/50 VUs, 27 complete and 0 interrupted iterations
+default   [  28% ] 21/50 VUs  2m13.0s/8m00.0s
+
+running (2m14.0s), 21/50 VUs, 27 complete and 0 interrupted iterations
+default   [  28% ] 21/50 VUs  2m14.0s/8m00.0s
+
+running (2m15.0s), 21/50 VUs, 27 complete and 0 interrupted iterations
+default   [  28% ] 21/50 VUs  2m15.0s/8m00.0s
+
+running (2m16.0s), 21/50 VUs, 27 complete and 0 interrupted iterations
+default   [  28% ] 21/50 VUs  2m16.0s/8m00.0s
+
+running (2m17.0s), 21/50 VUs, 27 complete and 0 interrupted iterations
+default   [  29% ] 21/50 VUs  2m17.0s/8m00.0s
+
+running (2m18.0s), 21/50 VUs, 27 complete and 0 interrupted iterations
+default   [  29% ] 21/50 VUs  2m18.0s/8m00.0s
+
+running (2m19.0s), 21/50 VUs, 27 complete and 0 interrupted iterations
+default   [  29% ] 21/50 VUs  2m19.0s/8m00.0s
+
+running (2m20.0s), 21/50 VUs, 27 complete and 0 interrupted iterations
+default   [  29% ] 21/50 VUs  2m20.0s/8m00.0s
+
+running (2m21.0s), 22/50 VUs, 27 complete and 0 interrupted iterations
+default   [  29% ] 22/50 VUs  2m21.0s/8m00.0s
+
+running (2m22.0s), 22/50 VUs, 27 complete and 0 interrupted iterations
+default   [  30% ] 22/50 VUs  2m22.0s/8m00.0s
+
+running (2m23.0s), 22/50 VUs, 28 complete and 0 interrupted iterations
+default   [  30% ] 22/50 VUs  2m23.0s/8m00.0s
+
+running (2m24.0s), 22/50 VUs, 28 complete and 0 interrupted iterations
+default   [  30% ] 22/50 VUs  2m24.0s/8m00.0s
+
+running (2m25.0s), 22/50 VUs, 28 complete and 0 interrupted iterations
+default   [  30% ] 22/50 VUs  2m25.0s/8m00.0s
+
+running (2m26.0s), 22/50 VUs, 30 complete and 0 interrupted iterations
+default   [  30% ] 22/50 VUs  2m26.0s/8m00.0s
+
+running (2m27.0s), 22/50 VUs, 31 complete and 0 interrupted iterations
+default   [  31% ] 22/50 VUs  2m27.0s/8m00.0s
+
+running (2m28.0s), 22/50 VUs, 31 complete and 0 interrupted iterations
+default   [  31% ] 22/50 VUs  2m28.0s/8m00.0s
+
+running (2m29.0s), 22/50 VUs, 32 complete and 0 interrupted iterations
+default   [  31% ] 22/50 VUs  2m29.0s/8m00.0s
+
+running (2m30.0s), 22/50 VUs, 33 complete and 0 interrupted iterations
+default   [  31% ] 22/50 VUs  2m30.0s/8m00.0s
+
+running (2m31.0s), 23/50 VUs, 33 complete and 0 interrupted iterations
+default   [  31% ] 23/50 VUs  2m31.0s/8m00.0s
+
+running (2m32.0s), 23/50 VUs, 33 complete and 0 interrupted iterations
+default   [  32% ] 23/50 VUs  2m32.0s/8m00.0s
+
+running (2m33.0s), 23/50 VUs, 33 complete and 0 interrupted iterations
+default   [  32% ] 23/50 VUs  2m33.0s/8m00.0s
+
+running (2m34.0s), 23/50 VUs, 33 complete and 0 interrupted iterations
+default   [  32% ] 23/50 VUs  2m34.0s/8m00.0s
+
+running (2m35.0s), 23/50 VUs, 33 complete and 0 interrupted iterations
+default   [  32% ] 23/50 VUs  2m35.0s/8m00.0s
+
+running (2m36.0s), 23/50 VUs, 33 complete and 0 interrupted iterations
+default   [  32% ] 23/50 VUs  2m36.0s/8m00.0s
+
+running (2m37.0s), 23/50 VUs, 33 complete and 0 interrupted iterations
+default   [  33% ] 23/50 VUs  2m37.0s/8m00.0s
+
+running (2m38.0s), 23/50 VUs, 33 complete and 0 interrupted iterations
+default   [  33% ] 23/50 VUs  2m38.0s/8m00.0s
+
+running (2m39.0s), 23/50 VUs, 33 complete and 0 interrupted iterations
+default   [  33% ] 23/50 VUs  2m39.0s/8m00.0s
+
+running (2m40.0s), 23/50 VUs, 33 complete and 0 interrupted iterations
+default   [  33% ] 23/50 VUs  2m40.0s/8m00.0s
+
+running (2m41.0s), 24/50 VUs, 33 complete and 0 interrupted iterations
+default   [  34% ] 24/50 VUs  2m41.0s/8m00.0s
+
+running (2m42.0s), 24/50 VUs, 33 complete and 0 interrupted iterations
+default   [  34% ] 24/50 VUs  2m42.0s/8m00.0s
+
+running (2m43.0s), 24/50 VUs, 33 complete and 0 interrupted iterations
+default   [  34% ] 24/50 VUs  2m43.0s/8m00.0s
+
+running (2m44.0s), 24/50 VUs, 33 complete and 0 interrupted iterations
+default   [  34% ] 24/50 VUs  2m44.0s/8m00.0s
+
+running (2m45.0s), 24/50 VUs, 34 complete and 0 interrupted iterations
+default   [  34% ] 24/50 VUs  2m45.0s/8m00.0s
+
+running (2m46.0s), 24/50 VUs, 34 complete and 0 interrupted iterations
+default   [  35% ] 24/50 VUs  2m46.0s/8m00.0s
+
+running (2m47.0s), 24/50 VUs, 34 complete and 0 interrupted iterations
+default   [  35% ] 24/50 VUs  2m47.0s/8m00.0s
+
+running (2m48.0s), 24/50 VUs, 34 complete and 0 interrupted iterations
+default   [  35% ] 24/50 VUs  2m48.0s/8m00.0s
+
+running (2m49.0s), 24/50 VUs, 34 complete and 0 interrupted iterations
+default   [  35% ] 24/50 VUs  2m49.0s/8m00.0s
+
+running (2m50.0s), 24/50 VUs, 34 complete and 0 interrupted iterations
+default   [  35% ] 24/50 VUs  2m50.0s/8m00.0s
+
+running (2m51.0s), 25/50 VUs, 34 complete and 0 interrupted iterations
+default   [  36% ] 25/50 VUs  2m51.0s/8m00.0s
+
+running (2m52.0s), 25/50 VUs, 34 complete and 0 interrupted iterations
+default   [  36% ] 25/50 VUs  2m52.0s/8m00.0s
+
+running (2m53.0s), 25/50 VUs, 34 complete and 0 interrupted iterations
+default   [  36% ] 25/50 VUs  2m53.0s/8m00.0s
+
+running (2m54.0s), 25/50 VUs, 35 complete and 0 interrupted iterations
+default   [  36% ] 25/50 VUs  2m54.0s/8m00.0s
+
+running (2m55.0s), 25/50 VUs, 35 complete and 0 interrupted iterations
+default   [  36% ] 25/50 VUs  2m55.0s/8m00.0s
+
+running (2m56.0s), 25/50 VUs, 35 complete and 0 interrupted iterations
+default   [  37% ] 25/50 VUs  2m56.0s/8m00.0s
+
+running (2m57.0s), 25/50 VUs, 35 complete and 0 interrupted iterations
+default   [  37% ] 25/50 VUs  2m57.0s/8m00.0s
+
+running (2m58.0s), 25/50 VUs, 35 complete and 0 interrupted iterations
+default   [  37% ] 25/50 VUs  2m58.0s/8m00.0s
+
+running (2m59.0s), 25/50 VUs, 35 complete and 0 interrupted iterations
+default   [  37% ] 25/50 VUs  2m59.0s/8m00.0s
+
+running (3m00.0s), 25/50 VUs, 35 complete and 0 interrupted iterations
+default   [  37% ] 25/50 VUs  3m00.0s/8m00.0s
+
+running (3m01.0s), 26/50 VUs, 35 complete and 0 interrupted iterations
+default   [  38% ] 26/50 VUs  3m01.0s/8m00.0s
+
+running (3m02.0s), 26/50 VUs, 35 complete and 0 interrupted iterations
+default   [  38% ] 26/50 VUs  3m02.0s/8m00.0s
+
+running (3m03.0s), 26/50 VUs, 35 complete and 0 interrupted iterations
+default   [  38% ] 26/50 VUs  3m03.0s/8m00.0s
+
+running (3m04.0s), 26/50 VUs, 35 complete and 0 interrupted iterations
+default   [  38% ] 26/50 VUs  3m04.0s/8m00.0s
+
+running (3m05.0s), 26/50 VUs, 35 complete and 0 interrupted iterations
+default   [  39% ] 26/50 VUs  3m05.0s/8m00.0s
+
+running (3m06.0s), 26/50 VUs, 35 complete and 0 interrupted iterations
+default   [  39% ] 26/50 VUs  3m06.0s/8m00.0s
+
+running (3m07.0s), 26/50 VUs, 37 complete and 0 interrupted iterations
+default   [  39% ] 26/50 VUs  3m07.0s/8m00.0s
+
+running (3m08.0s), 26/50 VUs, 38 complete and 0 interrupted iterations
+default   [  39% ] 26/50 VUs  3m08.0s/8m00.0s
+
+running (3m09.0s), 26/50 VUs, 38 complete and 0 interrupted iterations
+default   [  39% ] 26/50 VUs  3m09.0s/8m00.0s
+
+running (3m10.0s), 26/50 VUs, 38 complete and 0 interrupted iterations
+default   [  40% ] 26/50 VUs  3m10.0s/8m00.0s
+
+running (3m11.0s), 27/50 VUs, 38 complete and 0 interrupted iterations
+default   [  40% ] 27/50 VUs  3m11.0s/8m00.0s
+
+running (3m12.0s), 27/50 VUs, 39 complete and 0 interrupted iterations
+default   [  40% ] 27/50 VUs  3m12.0s/8m00.0s
+
+running (3m13.0s), 27/50 VUs, 39 complete and 0 interrupted iterations
+default   [  40% ] 27/50 VUs  3m13.0s/8m00.0s
+
+running (3m14.0s), 27/50 VUs, 39 complete and 0 interrupted iterations
+default   [  40% ] 27/50 VUs  3m14.0s/8m00.0s
+
+running (3m15.0s), 27/50 VUs, 39 complete and 0 interrupted iterations
+default   [  41% ] 27/50 VUs  3m15.0s/8m00.0s
+
+running (3m16.0s), 27/50 VUs, 39 complete and 0 interrupted iterations
+default   [  41% ] 27/50 VUs  3m16.0s/8m00.0s
+
+running (3m17.0s), 27/50 VUs, 39 complete and 0 interrupted iterations
+default   [  41% ] 27/50 VUs  3m17.0s/8m00.0s
+
+running (3m18.0s), 27/50 VUs, 41 complete and 0 interrupted iterations
+default   [  41% ] 27/50 VUs  3m18.0s/8m00.0s
+
+running (3m19.0s), 27/50 VUs, 41 complete and 0 interrupted iterations
+default   [  41% ] 27/50 VUs  3m19.0s/8m00.0s
+
+running (3m20.0s), 27/50 VUs, 41 complete and 0 interrupted iterations
+default   [  42% ] 27/50 VUs  3m20.0s/8m00.0s
+
+running (3m21.0s), 28/50 VUs, 41 complete and 0 interrupted iterations
+default   [  42% ] 28/50 VUs  3m21.0s/8m00.0s
+
+running (3m22.0s), 28/50 VUs, 41 complete and 0 interrupted iterations
+default   [  42% ] 28/50 VUs  3m22.0s/8m00.0s
+
+running (3m23.0s), 28/50 VUs, 41 complete and 0 interrupted iterations
+default   [  42% ] 28/50 VUs  3m23.0s/8m00.0s
+
+running (3m24.0s), 28/50 VUs, 42 complete and 0 interrupted iterations
+default   [  42% ] 28/50 VUs  3m24.0s/8m00.0s
+
+running (3m25.0s), 28/50 VUs, 42 complete and 0 interrupted iterations
+default   [  43% ] 28/50 VUs  3m25.0s/8m00.0s
+
+running (3m26.0s), 28/50 VUs, 44 complete and 0 interrupted iterations
+default   [  43% ] 28/50 VUs  3m26.0s/8m00.0s
+time="2026-12-03T11:14:55+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1Q6BK81N26R1626YK0V2N/line-items\": request timeout"
+time="2026-12-03T11:14:55+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1Q6N1AVM2BKRPDJVF4GXN/line-items\": request timeout"
+
+running (3m27.0s), 28/50 VUs, 44 complete and 0 interrupted iterations
+default   [  43% ] 28/50 VUs  3m27.0s/8m00.0s
+time="2026-12-03T11:14:55+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1Q6RAGGMT3CE0Y8ZVDPHK/line-items\": request timeout"
+
+running (3m28.0s), 28/50 VUs, 44 complete and 0 interrupted iterations
+default   [  43% ] 28/50 VUs  3m28.0s/8m00.0s
+
+running (3m29.0s), 28/50 VUs, 46 complete and 0 interrupted iterations
+default   [  44% ] 28/50 VUs  3m29.0s/8m00.0s
+
+running (3m30.0s), 28/50 VUs, 47 complete and 0 interrupted iterations
+default   [  44% ] 28/50 VUs  3m30.0s/8m00.0s
+
+running (3m31.0s), 29/50 VUs, 47 complete and 0 interrupted iterations
+default   [  44% ] 29/50 VUs  3m31.0s/8m00.0s
+
+running (3m32.0s), 29/50 VUs, 47 complete and 0 interrupted iterations
+default   [  44% ] 29/50 VUs  3m32.0s/8m00.0s
+
+running (3m33.0s), 29/50 VUs, 47 complete and 0 interrupted iterations
+default   [  44% ] 29/50 VUs  3m33.0s/8m00.0s
+
+running (3m34.0s), 29/50 VUs, 47 complete and 0 interrupted iterations
+default   [  45% ] 29/50 VUs  3m34.0s/8m00.0s
+
+running (3m35.0s), 29/50 VUs, 47 complete and 0 interrupted iterations
+default   [  45% ] 29/50 VUs  3m35.0s/8m00.0s
+
+running (3m36.0s), 29/50 VUs, 47 complete and 0 interrupted iterations
+default   [  45% ] 29/50 VUs  3m36.0s/8m00.0s
+
+running (3m37.0s), 29/50 VUs, 47 complete and 0 interrupted iterations
+default   [  45% ] 29/50 VUs  3m37.0s/8m00.0s
+
+running (3m38.0s), 29/50 VUs, 47 complete and 0 interrupted iterations
+default   [  45% ] 29/50 VUs  3m38.0s/8m00.0s
+
+running (3m39.0s), 29/50 VUs, 47 complete and 0 interrupted iterations
+default   [  46% ] 29/50 VUs  3m39.0s/8m00.0s
+
+running (3m40.0s), 29/50 VUs, 47 complete and 0 interrupted iterations
+default   [  46% ] 29/50 VUs  3m40.0s/8m00.0s
+
+running (3m41.0s), 30/50 VUs, 47 complete and 0 interrupted iterations
+default   [  46% ] 30/50 VUs  3m41.0s/8m00.0s
+
+running (3m42.0s), 30/50 VUs, 47 complete and 0 interrupted iterations
+default   [  46% ] 30/50 VUs  3m42.0s/8m00.0s
+time="2026-12-03T11:15:10+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1QNCXWTVNAMEC2BBPCBTV/line-items\": request timeout"
+
+running (3m43.0s), 30/50 VUs, 47 complete and 0 interrupted iterations
+default   [  46% ] 30/50 VUs  3m43.0s/8m00.0s
+
+running (3m44.0s), 30/50 VUs, 47 complete and 0 interrupted iterations
+default   [  47% ] 30/50 VUs  3m44.0s/8m00.0s
+
+running (3m45.0s), 30/50 VUs, 47 complete and 0 interrupted iterations
+default   [  47% ] 30/50 VUs  3m45.0s/8m00.0s
+
+running (3m46.0s), 30/50 VUs, 48 complete and 0 interrupted iterations
+default   [  47% ] 30/50 VUs  3m46.0s/8m00.0s
+
+running (3m47.0s), 30/50 VUs, 48 complete and 0 interrupted iterations
+default   [  47% ] 30/50 VUs  3m47.0s/8m00.0s
+
+running (3m48.0s), 30/50 VUs, 48 complete and 0 interrupted iterations
+default   [  47% ] 30/50 VUs  3m48.0s/8m00.0s
+
+running (3m49.0s), 30/50 VUs, 48 complete and 0 interrupted iterations
+default   [  48% ] 30/50 VUs  3m49.0s/8m00.0s
+
+running (3m50.0s), 30/50 VUs, 48 complete and 0 interrupted iterations
+default   [  48% ] 30/50 VUs  3m50.0s/8m00.0s
+
+running (3m51.0s), 31/50 VUs, 48 complete and 0 interrupted iterations
+default   [  48% ] 31/50 VUs  3m51.0s/8m00.0s
+time="2026-12-03T11:15:20+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1QWXPFYT6ZJYJSNJHSC5Z/line-items\": request timeout"
+
+running (3m52.0s), 31/50 VUs, 48 complete and 0 interrupted iterations
+default   [  48% ] 31/50 VUs  3m52.0s/8m00.0s
+
+running (3m53.0s), 31/50 VUs, 48 complete and 0 interrupted iterations
+default   [  49% ] 31/50 VUs  3m53.0s/8m00.0s
+
+running (3m54.0s), 31/50 VUs, 48 complete and 0 interrupted iterations
+default   [  49% ] 31/50 VUs  3m54.0s/8m00.0s
+
+running (3m55.0s), 31/50 VUs, 49 complete and 0 interrupted iterations
+default   [  49% ] 31/50 VUs  3m55.0s/8m00.0s
+time="2026-12-03T11:15:24+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1QYW5AZ4HS6TDQ6NBBDSN/line-items\": request timeout"
+
+running (3m56.0s), 31/50 VUs, 49 complete and 0 interrupted iterations
+default   [  49% ] 31/50 VUs  3m56.0s/8m00.0s
+
+running (3m57.0s), 31/50 VUs, 49 complete and 0 interrupted iterations
+default   [  49% ] 31/50 VUs  3m57.0s/8m00.0s
+
+running (3m58.0s), 31/50 VUs, 50 complete and 0 interrupted iterations
+default   [  50% ] 31/50 VUs  3m58.0s/8m00.0s
+time="2026-12-03T11:15:27+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1R0XSG6J2S8013J1GPKPP/line-items\": request timeout"
+
+running (3m59.0s), 31/50 VUs, 50 complete and 0 interrupted iterations
+default   [  50% ] 31/50 VUs  3m59.0s/8m00.0s
+time="2026-12-03T11:15:28+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1R140NC8CJS0XBARWFXS0/line-items\": request timeout"
+time="2026-12-03T11:15:28+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1R50V7Y9904NB33ZEA1PJ/line-items\": request timeout"
+
+running (4m00.0s), 31/50 VUs, 50 complete and 0 interrupted iterations
+default   [  50% ] 31/50 VUs  4m00.0s/8m00.0s
+
+running (4m01.0s), 32/50 VUs, 50 complete and 0 interrupted iterations
+default   [  50% ] 32/50 VUs  4m01.0s/8m00.0s
+time="2026-12-03T11:15:29+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1R5DPPNW64X1846PEDCYE/line-items\": request timeout"
+
+running (4m02.0s), 32/50 VUs, 53 complete and 0 interrupted iterations
+default   [  50% ] 32/50 VUs  4m02.0s/8m00.0s
+
+running (4m03.0s), 32/50 VUs, 54 complete and 0 interrupted iterations
+default   [  51% ] 32/50 VUs  4m03.0s/8m00.0s
+
+running (4m04.0s), 32/50 VUs, 54 complete and 0 interrupted iterations
+default   [  51% ] 32/50 VUs  4m04.0s/8m00.0s
+
+running (4m05.0s), 32/50 VUs, 54 complete and 0 interrupted iterations
+default   [  51% ] 32/50 VUs  4m05.0s/8m00.0s
+
+running (4m06.0s), 32/50 VUs, 54 complete and 0 interrupted iterations
+default   [  51% ] 32/50 VUs  4m06.0s/8m00.0s
+time="2026-12-03T11:15:35+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1RBNCRTHT9XNG11YMMRZZ/line-items\": request timeout"
+
+running (4m07.0s), 32/50 VUs, 54 complete and 0 interrupted iterations
+default   [  51% ] 32/50 VUs  4m07.0s/8m00.0s
+time="2026-12-03T11:15:36+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1RCEBWCZZ4XX1APKTQ2AJ/line-items\": request timeout"
+
+running (4m08.0s), 32/50 VUs, 54 complete and 0 interrupted iterations
+default   [  52% ] 32/50 VUs  4m08.0s/8m00.0s
+
+running (4m09.0s), 32/50 VUs, 54 complete and 0 interrupted iterations
+default   [  52% ] 32/50 VUs  4m09.0s/8m00.0s
+
+running (4m10.0s), 32/50 VUs, 56 complete and 0 interrupted iterations
+default   [  52% ] 32/50 VUs  4m10.0s/8m00.0s
+
+running (4m11.0s), 33/50 VUs, 56 complete and 0 interrupted iterations
+default   [  52% ] 33/50 VUs  4m11.0s/8m00.0s
+
+running (4m12.0s), 33/50 VUs, 56 complete and 0 interrupted iterations
+default   [  52% ] 33/50 VUs  4m12.0s/8m00.0s
+
+running (4m13.0s), 33/50 VUs, 56 complete and 0 interrupted iterations
+default   [  53% ] 33/50 VUs  4m13.0s/8m00.0s
+
+running (4m14.0s), 33/50 VUs, 56 complete and 0 interrupted iterations
+default   [  53% ] 33/50 VUs  4m14.0s/8m00.0s
+
+running (4m15.0s), 33/50 VUs, 56 complete and 0 interrupted iterations
+default   [  53% ] 33/50 VUs  4m15.0s/8m00.0s
+time="2026-12-03T11:15:43+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1RGV0AJZWBYSG7615SXPA/line-items\": request timeout"
+
+running (4m16.0s), 33/50 VUs, 56 complete and 0 interrupted iterations
+default   [  53% ] 33/50 VUs  4m16.0s/8m00.0s
+time="2026-12-03T11:15:45+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1RNTM0G8X8YKDWJ3A2QXZ/line-items\": request timeout"
+
+running (4m17.0s), 33/50 VUs, 56 complete and 0 interrupted iterations
+default   [  54% ] 33/50 VUs  4m17.0s/8m00.0s
+
+running (4m18.0s), 33/50 VUs, 57 complete and 0 interrupted iterations
+default   [  54% ] 33/50 VUs  4m18.0s/8m00.0s
+
+running (4m19.0s), 33/50 VUs, 58 complete and 0 interrupted iterations
+default   [  54% ] 33/50 VUs  4m19.0s/8m00.0s
+
+running (4m20.0s), 33/50 VUs, 58 complete and 0 interrupted iterations
+default   [  54% ] 33/50 VUs  4m20.0s/8m00.0s
+
+running (4m21.0s), 34/50 VUs, 58 complete and 0 interrupted iterations
+default   [  54% ] 34/50 VUs  4m21.0s/8m00.0s
+
+running (4m22.0s), 34/50 VUs, 58 complete and 0 interrupted iterations
+default   [  55% ] 34/50 VUs  4m22.0s/8m00.0s
+
+running (4m23.0s), 34/50 VUs, 58 complete and 0 interrupted iterations
+default   [  55% ] 34/50 VUs  4m23.0s/8m00.0s
+
+running (4m24.0s), 34/50 VUs, 58 complete and 0 interrupted iterations
+default   [  55% ] 34/50 VUs  4m24.0s/8m00.0s
+
+running (4m25.0s), 34/50 VUs, 58 complete and 0 interrupted iterations
+default   [  55% ] 34/50 VUs  4m25.0s/8m00.0s
+time="2026-12-03T11:15:54+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1RWVM6A5PHY27684NBZQT/line-items\": request timeout"
+
+running (4m26.0s), 34/50 VUs, 58 complete and 0 interrupted iterations
+default   [  55% ] 34/50 VUs  4m26.0s/8m00.0s
+
+running (4m27.0s), 34/50 VUs, 59 complete and 0 interrupted iterations
+default   [  56% ] 34/50 VUs  4m27.0s/8m00.0s
+
+running (4m28.0s), 34/50 VUs, 59 complete and 0 interrupted iterations
+default   [  56% ] 34/50 VUs  4m28.0s/8m00.0s
+
+running (4m29.0s), 34/50 VUs, 59 complete and 0 interrupted iterations
+default   [  56% ] 34/50 VUs  4m29.0s/8m00.0s
+
+running (4m30.0s), 34/50 VUs, 59 complete and 0 interrupted iterations
+default   [  56% ] 34/50 VUs  4m30.0s/8m00.0s
+
+running (4m31.0s), 35/50 VUs, 59 complete and 0 interrupted iterations
+default   [  56% ] 35/50 VUs  4m31.0s/8m00.0s
+time="2026-12-03T11:15:59+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1RZFPQYCR1VHY92YEJ6CA/line-items\": request timeout"
+
+running (4m32.0s), 35/50 VUs, 59 complete and 0 interrupted iterations
+default   [  57% ] 35/50 VUs  4m32.0s/8m00.0s
+
+running (4m33.0s), 35/50 VUs, 59 complete and 0 interrupted iterations
+default   [  57% ] 35/50 VUs  4m33.0s/8m00.0s
+
+running (4m34.0s), 35/50 VUs, 60 complete and 0 interrupted iterations
+default   [  57% ] 35/50 VUs  4m34.0s/8m00.0s
+
+running (4m35.0s), 35/50 VUs, 60 complete and 0 interrupted iterations
+default   [  57% ] 35/50 VUs  4m35.0s/8m00.0s
+
+running (4m36.0s), 35/50 VUs, 60 complete and 0 interrupted iterations
+default   [  57% ] 35/50 VUs  4m36.0s/8m00.0s
+
+running (4m37.0s), 35/50 VUs, 60 complete and 0 interrupted iterations
+default   [  58% ] 35/50 VUs  4m37.0s/8m00.0s
+
+running (4m38.0s), 35/50 VUs, 60 complete and 0 interrupted iterations
+default   [  58% ] 35/50 VUs  4m38.0s/8m00.0s
+
+running (4m39.0s), 35/50 VUs, 60 complete and 0 interrupted iterations
+default   [  58% ] 35/50 VUs  4m39.0s/8m00.0s
+
+running (4m40.0s), 35/50 VUs, 60 complete and 0 interrupted iterations
+default   [  58% ] 35/50 VUs  4m40.0s/8m00.0s
+time="2026-12-03T11:16:08+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1S6GQFQPARPEVSFCJXHM8/line-items\": request timeout"
+
+running (4m41.0s), 36/50 VUs, 60 complete and 0 interrupted iterations
+default   [  59% ] 36/50 VUs  4m41.0s/8m00.0s
+
+running (4m42.0s), 36/50 VUs, 61 complete and 0 interrupted iterations
+default   [  59% ] 36/50 VUs  4m42.0s/8m00.0s
+
+running (4m43.0s), 36/50 VUs, 61 complete and 0 interrupted iterations
+default   [  59% ] 36/50 VUs  4m43.0s/8m00.0s
+time="2026-12-03T11:16:12+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1S92209BTME8FK26TFQ6T/line-items\": request timeout"
+
+running (4m44.0s), 36/50 VUs, 61 complete and 0 interrupted iterations
+default   [  59% ] 36/50 VUs  4m44.0s/8m00.0s
+time="2026-12-03T11:16:13+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1SA1CRN46JPPDJKC6DJCD/line-items\": request timeout"
+
+running (4m45.0s), 36/50 VUs, 61 complete and 0 interrupted iterations
+default   [  59% ] 36/50 VUs  4m45.0s/8m00.0s
+time="2026-12-03T11:16:13+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1SAH4GKY445G14TR7NCQS/line-items\": request timeout"
+
+running (4m46.0s), 36/50 VUs, 62 complete and 0 interrupted iterations
+default   [  60% ] 36/50 VUs  4m46.0s/8m00.0s
+
+running (4m47.0s), 36/50 VUs, 63 complete and 0 interrupted iterations
+default   [  60% ] 36/50 VUs  4m47.0s/8m00.0s
+
+running (4m48.0s), 36/50 VUs, 64 complete and 0 interrupted iterations
+default   [  60% ] 36/50 VUs  4m48.0s/8m00.0s
+
+running (4m49.0s), 36/50 VUs, 64 complete and 0 interrupted iterations
+default   [  60% ] 36/50 VUs  4m49.0s/8m00.0s
+
+running (4m50.0s), 36/50 VUs, 64 complete and 0 interrupted iterations
+default   [  60% ] 36/50 VUs  4m50.0s/8m00.0s
+time="2026-12-03T11:16:19+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1SG68BCPZNDEZF77HY1H4/line-items\": request timeout"
+
+running (4m51.0s), 37/50 VUs, 64 complete and 0 interrupted iterations
+default   [  61% ] 37/50 VUs  4m51.0s/8m00.0s
+
+running (4m52.0s), 37/50 VUs, 65 complete and 0 interrupted iterations
+default   [  61% ] 37/50 VUs  4m52.0s/8m00.0s
+time="2026-12-03T11:16:21+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1SGS1JMKANHF7853AT965/line-items\": request timeout"
+
+running (4m53.0s), 37/50 VUs, 65 complete and 0 interrupted iterations
+default   [  61% ] 37/50 VUs  4m53.0s/8m00.0s
+
+running (4m54.0s), 37/50 VUs, 65 complete and 0 interrupted iterations
+default   [  61% ] 37/50 VUs  4m54.0s/8m00.0s
+
+running (4m55.0s), 37/50 VUs, 65 complete and 0 interrupted iterations
+default   [  61% ] 37/50 VUs  4m55.0s/8m00.0s
+
+running (4m56.0s), 37/50 VUs, 66 complete and 0 interrupted iterations
+default   [  62% ] 37/50 VUs  4m56.0s/8m00.0s
+
+running (4m57.0s), 37/50 VUs, 66 complete and 0 interrupted iterations
+default   [  62% ] 37/50 VUs  4m57.0s/8m00.0s
+
+running (4m58.0s), 37/50 VUs, 66 complete and 0 interrupted iterations
+default   [  62% ] 37/50 VUs  4m58.0s/8m00.0s
+
+running (4m59.0s), 37/50 VUs, 66 complete and 0 interrupted iterations
+default   [  62% ] 37/50 VUs  4m59.0s/8m00.0s
+
+running (5m00.0s), 37/50 VUs, 66 complete and 0 interrupted iterations
+default   [  62% ] 37/50 VUs  5m00.0s/8m00.0s
+
+running (5m01.0s), 38/50 VUs, 66 complete and 0 interrupted iterations
+default   [  63% ] 38/50 VUs  5m01.0s/8m00.0s
+time="2026-12-03T11:16:29+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1SS8VJERB8MJZ059PSRW6/line-items\": request timeout"
+time="2026-12-03T11:16:30+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1SSJJKVSYQKTH2HX63WBJ/line-items\": request timeout"
+time="2026-12-03T11:16:30+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1SSF10HV5NBJDGPGPK33T/line-items\": request timeout"
+
+running (5m02.0s), 38/50 VUs, 66 complete and 0 interrupted iterations
+default   [  63% ] 38/50 VUs  5m02.0s/8m00.0s
+
+running (5m03.0s), 38/50 VUs, 66 complete and 0 interrupted iterations
+default   [  63% ] 38/50 VUs  5m03.0s/8m00.0s
+time="2026-12-03T11:16:32+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1SYEDA9SAV7CWP7EZSAQZ/line-items\": request timeout"
+
+running (5m04.0s), 38/50 VUs, 69 complete and 0 interrupted iterations
+default   [  63% ] 38/50 VUs  5m04.0s/8m00.0s
+time="2026-12-03T11:16:33+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1SZQ8CF5HBN84QM2EZA1J/line-items\": request timeout"
+
+running (5m05.0s), 38/50 VUs, 69 complete and 0 interrupted iterations
+default   [  64% ] 38/50 VUs  5m05.0s/8m00.0s
+time="2026-12-03T11:16:34+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1T06Q8EG03G8AY9B34MZE/line-items\": request timeout"
+time="2026-12-03T11:16:34+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1T0ZQ7VZKBJ0AY2AAD7YM/line-items\": request timeout"
+
+running (5m06.0s), 38/50 VUs, 70 complete and 0 interrupted iterations
+default   [  64% ] 38/50 VUs  5m06.0s/8m00.0s
+time="2026-12-03T11:16:34+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1T102ENQ8VK666S7NHTP5/line-items\": request timeout"
+time="2026-12-03T11:16:34+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1T167T36S68SD06M55WV5/line-items\": request timeout"
+
+running (5m07.0s), 38/50 VUs, 71 complete and 0 interrupted iterations
+default   [  64% ] 38/50 VUs  5m07.0s/8m00.0s
+time="2026-12-03T11:16:36+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1T2BEZGPKJMD9D9DN2PAZ/line-items\": request timeout"
+
+running (5m08.0s), 38/50 VUs, 73 complete and 0 interrupted iterations
+default   [  64% ] 38/50 VUs  5m08.0s/8m00.0s
+
+running (5m09.0s), 38/50 VUs, 75 complete and 0 interrupted iterations
+default   [  64% ] 38/50 VUs  5m09.0s/8m00.0s
+
+running (5m10.0s), 38/50 VUs, 76 complete and 0 interrupted iterations
+default   [  65% ] 38/50 VUs  5m10.0s/8m00.0s
+
+running (5m11.0s), 39/50 VUs, 76 complete and 0 interrupted iterations
+default   [  65% ] 39/50 VUs  5m11.0s/8m00.0s
+
+running (5m12.0s), 39/50 VUs, 76 complete and 0 interrupted iterations
+default   [  65% ] 39/50 VUs  5m12.0s/8m00.0s
+
+running (5m13.0s), 39/50 VUs, 76 complete and 0 interrupted iterations
+default   [  65% ] 39/50 VUs  5m13.0s/8m00.0s
+
+running (5m14.0s), 39/50 VUs, 76 complete and 0 interrupted iterations
+default   [  65% ] 39/50 VUs  5m14.0s/8m00.0s
+
+running (5m15.0s), 39/50 VUs, 76 complete and 0 interrupted iterations
+default   [  66% ] 39/50 VUs  5m15.0s/8m00.0s
+
+running (5m16.0s), 39/50 VUs, 76 complete and 0 interrupted iterations
+default   [  66% ] 39/50 VUs  5m16.0s/8m00.0s
+
+running (5m17.0s), 39/50 VUs, 76 complete and 0 interrupted iterations
+default   [  66% ] 39/50 VUs  5m17.0s/8m00.0s
+
+running (5m18.0s), 39/50 VUs, 76 complete and 0 interrupted iterations
+default   [  66% ] 39/50 VUs  5m18.0s/8m00.0s
+
+running (5m19.0s), 39/50 VUs, 76 complete and 0 interrupted iterations
+default   [  66% ] 39/50 VUs  5m19.0s/8m00.0s
+
+running (5m20.0s), 39/50 VUs, 76 complete and 0 interrupted iterations
+default   [  67% ] 39/50 VUs  5m20.0s/8m00.0s
+
+running (5m21.0s), 40/50 VUs, 76 complete and 0 interrupted iterations
+default   [  67% ] 40/50 VUs  5m21.0s/8m00.0s
+time="2026-12-03T11:16:50+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1TCKS544MQ7JB9AZKJHCY/line-items\": request timeout"
+
+running (5m22.0s), 40/50 VUs, 76 complete and 0 interrupted iterations
+default   [  67% ] 40/50 VUs  5m22.0s/8m00.0s
+
+running (5m23.0s), 40/50 VUs, 76 complete and 0 interrupted iterations
+default   [  67% ] 40/50 VUs  5m23.0s/8m00.0s
+
+running (5m24.0s), 40/50 VUs, 77 complete and 0 interrupted iterations
+default   [  67% ] 40/50 VUs  5m24.0s/8m00.0s
+
+running (5m25.0s), 40/50 VUs, 77 complete and 0 interrupted iterations
+default   [  68% ] 40/50 VUs  5m25.0s/8m00.0s
+
+running (5m26.0s), 40/50 VUs, 77 complete and 0 interrupted iterations
+default   [  68% ] 40/50 VUs  5m26.0s/8m00.0s
+
+running (5m27.0s), 40/50 VUs, 77 complete and 0 interrupted iterations
+default   [  68% ] 40/50 VUs  5m27.0s/8m00.0s
+time="2026-12-03T11:16:56+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1TNZGQYQB6SVQJ7MCNEEM/line-items\": request timeout"
+
+running (5m28.0s), 40/50 VUs, 77 complete and 0 interrupted iterations
+default   [  68% ] 40/50 VUs  5m28.0s/8m00.0s
+
+running (5m29.0s), 40/50 VUs, 77 complete and 0 interrupted iterations
+default   [  69% ] 40/50 VUs  5m29.0s/8m00.0s
+
+running (5m30.0s), 40/50 VUs, 77 complete and 0 interrupted iterations
+default   [  69% ] 40/50 VUs  5m30.0s/8m00.0s
+
+running (5m31.0s), 41/50 VUs, 78 complete and 0 interrupted iterations
+default   [  69% ] 41/50 VUs  5m31.0s/8m00.0s
+
+running (5m32.0s), 41/50 VUs, 78 complete and 0 interrupted iterations
+default   [  69% ] 41/50 VUs  5m32.0s/8m00.0s
+time="2026-12-03T11:17:00+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1TQ1VVG8GQMFTTJSZTDMQ/line-items\": request timeout"
+
+running (5m33.0s), 41/50 VUs, 78 complete and 0 interrupted iterations
+default   [  69% ] 41/50 VUs  5m33.0s/8m00.0s
+
+running (5m34.0s), 41/50 VUs, 79 complete and 0 interrupted iterations
+default   [  70% ] 41/50 VUs  5m34.0s/8m00.0s
+
+running (5m35.0s), 41/50 VUs, 79 complete and 0 interrupted iterations
+default   [  70% ] 41/50 VUs  5m35.0s/8m00.0s
+time="2026-12-03T11:17:04+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1TXZRQRQPDRTY8V3XAVWP/line-items\": request timeout"
+
+running (5m36.0s), 41/50 VUs, 79 complete and 0 interrupted iterations
+default   [  70% ] 41/50 VUs  5m36.0s/8m00.0s
+
+running (5m37.0s), 41/50 VUs, 79 complete and 0 interrupted iterations
+default   [  70% ] 41/50 VUs  5m37.0s/8m00.0s
+
+running (5m38.0s), 41/50 VUs, 80 complete and 0 interrupted iterations
+default   [  70% ] 41/50 VUs  5m38.0s/8m00.0s
+
+running (5m39.0s), 41/50 VUs, 80 complete and 0 interrupted iterations
+default   [  71% ] 41/50 VUs  5m39.0s/8m00.0s
+
+running (5m40.0s), 41/50 VUs, 80 complete and 0 interrupted iterations
+default   [  71% ] 41/50 VUs  5m40.0s/8m00.0s
+time="2026-12-03T11:17:08+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (5m41.0s), 42/50 VUs, 80 complete and 0 interrupted iterations
+default   [  71% ] 42/50 VUs  5m41.0s/8m00.0s
+time="2026-12-03T11:17:09+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:17:10+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1V0MAPM2P8YJ27Q2GNS2B/line-items\": request timeout"
+time="2026-12-03T11:17:10+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1V0H8HFZDM3K8JCJVD0XZ/line-items\": request timeout"
+
+running (5m42.0s), 42/50 VUs, 80 complete and 0 interrupted iterations
+default   [  71% ] 42/50 VUs  5m42.0s/8m00.0s
+time="2026-12-03T11:17:10+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1V16XF2Q43S5ZE41P6AQT/line-items\": request timeout"
+time="2026-12-03T11:17:11+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1V1WPKMK9Q4BJX8SGQH44/line-items\": request timeout"
+time="2026-12-03T11:17:11+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1V1ZT3G2491ES4SFW2S6V/line-items\": request timeout"
+
+running (5m43.0s), 42/50 VUs, 81 complete and 0 interrupted iterations
+default   [  71% ] 42/50 VUs  5m43.0s/8m00.0s
+time="2026-12-03T11:17:12+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1V2Z51PPD5ZTJ0TSV1DHQ/line-items\": request timeout"
+
+running (5m44.0s), 42/50 VUs, 84 complete and 0 interrupted iterations
+default   [  72% ] 42/50 VUs  5m44.0s/8m00.0s
+
+running (5m45.0s), 42/50 VUs, 87 complete and 0 interrupted iterations
+default   [  72% ] 42/50 VUs  5m45.0s/8m00.0s
+time="2026-12-03T11:17:14+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (5m46.0s), 42/50 VUs, 87 complete and 0 interrupted iterations
+default   [  72% ] 42/50 VUs  5m46.0s/8m00.0s
+time="2026-12-03T11:17:15+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (5m47.0s), 42/50 VUs, 88 complete and 0 interrupted iterations
+default   [  72% ] 42/50 VUs  5m47.0s/8m00.0s
+time="2026-12-03T11:17:15+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (5m48.0s), 42/50 VUs, 89 complete and 0 interrupted iterations
+default   [  72% ] 42/50 VUs  5m48.0s/8m00.0s
+
+running (5m49.0s), 42/50 VUs, 90 complete and 0 interrupted iterations
+default   [  73% ] 42/50 VUs  5m49.0s/8m00.0s
+
+running (5m50.0s), 42/50 VUs, 91 complete and 0 interrupted iterations
+default   [  73% ] 42/50 VUs  5m50.0s/8m00.0s
+time="2026-12-03T11:17:18+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (5m51.0s), 43/50 VUs, 91 complete and 0 interrupted iterations
+default   [  73% ] 43/50 VUs  5m51.0s/8m00.0s
+time="2026-12-03T11:17:20+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (5m52.0s), 43/50 VUs, 91 complete and 0 interrupted iterations
+default   [  73% ] 43/50 VUs  5m52.0s/8m00.0s
+
+running (5m53.0s), 43/50 VUs, 92 complete and 0 interrupted iterations
+default   [  74% ] 43/50 VUs  5m53.0s/8m00.0s
+time="2026-12-03T11:17:22+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1VBJ52B15EWNV3NM8D5GV/line-items\": request timeout"
+time="2026-12-03T11:17:22+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1VBFB9E7DVW2WB976NM79/line-items\": request timeout"
+time="2026-12-03T11:17:22+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1VBF42BKTMM4VZWRHVCZX/line-items\": request timeout"
+
+running (5m54.0s), 43/50 VUs, 92 complete and 0 interrupted iterations
+default   [  74% ] 43/50 VUs  5m54.0s/8m00.0s
+
+running (5m55.0s), 43/50 VUs, 94 complete and 0 interrupted iterations
+default   [  74% ] 43/50 VUs  5m55.0s/8m00.0s
+time="2026-12-03T11:17:24+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (5m56.0s), 43/50 VUs, 96 complete and 0 interrupted iterations
+default   [  74% ] 43/50 VUs  5m56.0s/8m00.0s
+
+running (5m57.0s), 43/50 VUs, 96 complete and 0 interrupted iterations
+default   [  74% ] 43/50 VUs  5m57.0s/8m00.0s
+
+running (5m58.0s), 43/50 VUs, 96 complete and 0 interrupted iterations
+default   [  75% ] 43/50 VUs  5m58.0s/8m00.0s
+
+running (5m59.0s), 43/50 VUs, 97 complete and 0 interrupted iterations
+default   [  75% ] 43/50 VUs  5m59.0s/8m00.0s
+
+running (6m00.0s), 43/50 VUs, 97 complete and 0 interrupted iterations
+default   [  75% ] 43/50 VUs  6m00.0s/8m00.0s
+time="2026-12-03T11:17:28+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m01.0s), 44/50 VUs, 97 complete and 0 interrupted iterations
+default   [  75% ] 44/50 VUs  6m01.0s/8m00.0s
+
+running (6m02.0s), 44/50 VUs, 98 complete and 0 interrupted iterations
+default   [  75% ] 44/50 VUs  6m02.0s/8m00.0s
+
+running (6m03.0s), 44/50 VUs, 98 complete and 0 interrupted iterations
+default   [  76% ] 44/50 VUs  6m03.0s/8m00.0s
+time="2026-12-03T11:17:31+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:17:31+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:17:32+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1VMET7DZVJ5EKFW1J73MH/line-items\": request timeout"
+time="2026-12-03T11:17:32+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m04.0s), 44/50 VUs, 98 complete and 0 interrupted iterations
+default   [  76% ] 44/50 VUs  6m04.0s/8m00.0s
+
+running (6m05.0s), 44/50 VUs, 98 complete and 0 interrupted iterations
+default   [  76% ] 44/50 VUs  6m05.0s/8m00.0s
+time="2026-12-03T11:17:33+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1VNTCK2MEQ6V61SRECVFV/line-items\": request timeout"
+time="2026-12-03T11:17:34+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1VNAQJX29G54ZEVPBTKW7/line-items\": request timeout"
+time="2026-12-03T11:17:34+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m06.0s), 44/50 VUs, 101 complete and 0 interrupted iterations
+default   [  76% ] 44/50 VUs  6m06.0s/8m00.0s
+time="2026-12-03T11:17:35+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m07.0s), 44/50 VUs, 103 complete and 0 interrupted iterations
+default   [  76% ] 44/50 VUs  6m07.0s/8m00.0s
+time="2026-12-03T11:17:35+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:17:36+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m08.0s), 44/50 VUs, 105 complete and 0 interrupted iterations
+default   [  77% ] 44/50 VUs  6m08.0s/8m00.0s
+time="2026-12-03T11:17:37+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:17:37+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m09.0s), 44/50 VUs, 107 complete and 0 interrupted iterations
+default   [  77% ] 44/50 VUs  6m09.0s/8m00.0s
+time="2026-12-03T11:17:38+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m10.0s), 44/50 VUs, 107 complete and 0 interrupted iterations
+default   [  77% ] 44/50 VUs  6m10.0s/8m00.0s
+time="2026-12-03T11:17:38+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m11.0s), 45/50 VUs, 111 complete and 0 interrupted iterations
+default   [  77% ] 45/50 VUs  6m11.0s/8m00.0s
+
+running (6m12.0s), 45/50 VUs, 111 complete and 0 interrupted iterations
+default   [  77% ] 45/50 VUs  6m12.0s/8m00.0s
+
+running (6m13.0s), 45/50 VUs, 112 complete and 0 interrupted iterations
+default   [  78% ] 45/50 VUs  6m13.0s/8m00.0s
+
+running (6m14.0s), 45/50 VUs, 112 complete and 0 interrupted iterations
+default   [  78% ] 45/50 VUs  6m14.0s/8m00.0s
+
+running (6m15.0s), 45/50 VUs, 112 complete and 0 interrupted iterations
+default   [  78% ] 45/50 VUs  6m15.0s/8m00.0s
+
+running (6m16.0s), 45/50 VUs, 112 complete and 0 interrupted iterations
+default   [  78% ] 45/50 VUs  6m16.0s/8m00.0s
+
+running (6m17.0s), 45/50 VUs, 112 complete and 0 interrupted iterations
+default   [  79% ] 45/50 VUs  6m17.0s/8m00.0s
+
+running (6m18.0s), 45/50 VUs, 112 complete and 0 interrupted iterations
+default   [  79% ] 45/50 VUs  6m18.0s/8m00.0s
+time="2026-12-03T11:17:46+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1VXH78KXSEYFBY11QRYJ9/line-items\": request timeout"
+
+running (6m19.0s), 45/50 VUs, 112 complete and 0 interrupted iterations
+default   [  79% ] 45/50 VUs  6m19.0s/8m00.0s
+
+running (6m20.0s), 45/50 VUs, 113 complete and 0 interrupted iterations
+default   [  79% ] 45/50 VUs  6m20.0s/8m00.0s
+time="2026-12-03T11:17:48+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m21.0s), 46/50 VUs, 113 complete and 0 interrupted iterations
+default   [  79% ] 46/50 VUs  6m21.0s/8m00.0s
+
+running (6m22.0s), 46/50 VUs, 114 complete and 0 interrupted iterations
+default   [  80% ] 46/50 VUs  6m22.0s/8m00.0s
+
+running (6m23.0s), 46/50 VUs, 114 complete and 0 interrupted iterations
+default   [  80% ] 46/50 VUs  6m23.0s/8m00.0s
+time="2026-12-03T11:17:52+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1VY3RJHX6MRZS3B07TGVX/line-items\": request timeout"
+time="2026-12-03T11:17:52+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m24.0s), 46/50 VUs, 114 complete and 0 interrupted iterations
+default   [  80% ] 46/50 VUs  6m24.0s/8m00.0s
+
+running (6m25.0s), 46/50 VUs, 114 complete and 0 interrupted iterations
+default   [  80% ] 46/50 VUs  6m25.0s/8m00.0s
+
+running (6m26.0s), 46/50 VUs, 115 complete and 0 interrupted iterations
+default   [  80% ] 46/50 VUs  6m26.0s/8m00.0s
+
+running (6m27.0s), 46/50 VUs, 116 complete and 0 interrupted iterations
+default   [  81% ] 46/50 VUs  6m27.0s/8m00.0s
+
+running (6m28.0s), 46/50 VUs, 116 complete and 0 interrupted iterations
+default   [  81% ] 46/50 VUs  6m28.0s/8m00.0s
+
+running (6m29.0s), 46/50 VUs, 116 complete and 0 interrupted iterations
+default   [  81% ] 46/50 VUs  6m29.0s/8m00.0s
+
+running (6m30.0s), 46/50 VUs, 116 complete and 0 interrupted iterations
+default   [  81% ] 46/50 VUs  6m30.0s/8m00.0s
+time="2026-12-03T11:17:58+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:17:58+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:17:59+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts/cart_01M8X1W4YJ6YP2MS68BSKZQBFR/line-items\": request timeout"
+
+running (6m31.0s), 47/50 VUs, 116 complete and 0 interrupted iterations
+default   [  81% ] 47/50 VUs  6m31.0s/8m00.0s
+
+running (6m32.0s), 47/50 VUs, 116 complete and 0 interrupted iterations
+default   [  82% ] 47/50 VUs  6m32.0s/8m00.0s
+
+running (6m33.0s), 47/50 VUs, 118 complete and 0 interrupted iterations
+default   [  82% ] 47/50 VUs  6m33.0s/8m00.0s
+time="2026-12-03T11:18:01+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m34.0s), 47/50 VUs, 119 complete and 0 interrupted iterations
+default   [  82% ] 47/50 VUs  6m34.0s/8m00.0s
+
+running (6m35.0s), 47/50 VUs, 120 complete and 0 interrupted iterations
+default   [  82% ] 47/50 VUs  6m35.0s/8m00.0s
+
+running (6m36.0s), 47/50 VUs, 120 complete and 0 interrupted iterations
+default   [  82% ] 47/50 VUs  6m36.0s/8m00.0s
+
+running (6m37.0s), 47/50 VUs, 120 complete and 0 interrupted iterations
+default   [  83% ] 47/50 VUs  6m37.0s/8m00.0s
+time="2026-12-03T11:18:05+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m38.0s), 47/50 VUs, 120 complete and 0 interrupted iterations
+default   [  83% ] 47/50 VUs  6m38.0s/8m00.0s
+
+running (6m39.0s), 47/50 VUs, 120 complete and 0 interrupted iterations
+default   [  83% ] 47/50 VUs  6m39.0s/8m00.0s
+
+running (6m40.0s), 47/50 VUs, 121 complete and 0 interrupted iterations
+default   [  83% ] 47/50 VUs  6m40.0s/8m00.0s
+time="2026-12-03T11:18:08+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m41.0s), 48/50 VUs, 121 complete and 0 interrupted iterations
+default   [  84% ] 48/50 VUs  6m41.0s/8m00.0s
+
+running (6m42.0s), 48/50 VUs, 122 complete and 0 interrupted iterations
+default   [  84% ] 48/50 VUs  6m42.0s/8m00.0s
+time="2026-12-03T11:18:11+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m43.0s), 48/50 VUs, 122 complete and 0 interrupted iterations
+default   [  84% ] 48/50 VUs  6m43.0s/8m00.0s
+time="2026-12-03T11:18:11+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:18:12+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:18:12+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m44.0s), 48/50 VUs, 122 complete and 0 interrupted iterations
+default   [  84% ] 48/50 VUs  6m44.0s/8m00.0s
+time="2026-12-03T11:18:13+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:18:13+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:18:13+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m45.0s), 48/50 VUs, 123 complete and 0 interrupted iterations
+default   [  84% ] 48/50 VUs  6m45.0s/8m00.0s
+
+running (6m46.0s), 48/50 VUs, 127 complete and 0 interrupted iterations
+default   [  85% ] 48/50 VUs  6m46.0s/8m00.0s
+time="2026-12-03T11:18:15+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m47.0s), 48/50 VUs, 128 complete and 0 interrupted iterations
+default   [  85% ] 48/50 VUs  6m47.0s/8m00.0s
+time="2026-12-03T11:18:16+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m48.0s), 48/50 VUs, 129 complete and 0 interrupted iterations
+default   [  85% ] 48/50 VUs  6m48.0s/8m00.0s
+time="2026-12-03T11:18:17+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m49.0s), 48/50 VUs, 130 complete and 0 interrupted iterations
+default   [  85% ] 48/50 VUs  6m49.0s/8m00.0s
+time="2026-12-03T11:18:17+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m50.0s), 48/50 VUs, 131 complete and 0 interrupted iterations
+default   [  85% ] 48/50 VUs  6m50.0s/8m00.0s
+time="2026-12-03T11:18:18+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m51.0s), 49/50 VUs, 132 complete and 0 interrupted iterations
+default   [  86% ] 49/50 VUs  6m51.0s/8m00.0s
+
+running (6m52.0s), 49/50 VUs, 133 complete and 0 interrupted iterations
+default   [  86% ] 49/50 VUs  6m52.0s/8m00.0s
+time="2026-12-03T11:18:21+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m53.0s), 49/50 VUs, 134 complete and 0 interrupted iterations
+default   [  86% ] 49/50 VUs  6m53.0s/8m00.0s
+
+running (6m54.0s), 49/50 VUs, 135 complete and 0 interrupted iterations
+default   [  86% ] 49/50 VUs  6m54.0s/8m00.0s
+time="2026-12-03T11:18:23+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:18:23+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m55.0s), 49/50 VUs, 135 complete and 0 interrupted iterations
+default   [  86% ] 49/50 VUs  6m55.0s/8m00.0s
+time="2026-12-03T11:18:23+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:18:24+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m56.0s), 49/50 VUs, 136 complete and 0 interrupted iterations
+default   [  87% ] 49/50 VUs  6m56.0s/8m00.0s
+
+running (6m57.0s), 49/50 VUs, 137 complete and 0 interrupted iterations
+default   [  87% ] 49/50 VUs  6m57.0s/8m00.0s
+
+running (6m58.0s), 49/50 VUs, 138 complete and 0 interrupted iterations
+default   [  87% ] 49/50 VUs  6m58.0s/8m00.0s
+time="2026-12-03T11:18:26+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (6m59.0s), 49/50 VUs, 139 complete and 0 interrupted iterations
+default   [  87% ] 49/50 VUs  6m59.0s/8m00.0s
+
+running (7m00.0s), 49/50 VUs, 140 complete and 0 interrupted iterations
+default   [  87% ] 49/50 VUs  7m00.0s/8m00.0s
+time="2026-12-03T11:18:28+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m01.0s), 50/50 VUs, 140 complete and 0 interrupted iterations
+default   [  88% ] 50/50 VUs  7m01.0s/8m00.0s
+time="2026-12-03T11:18:30+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m02.0s), 50/50 VUs, 141 complete and 0 interrupted iterations
+default   [  88% ] 50/50 VUs  7m02.0s/8m00.0s
+
+running (7m03.0s), 50/50 VUs, 141 complete and 0 interrupted iterations
+default   [  88% ] 50/50 VUs  7m03.0s/8m00.0s
+
+running (7m04.0s), 50/50 VUs, 142 complete and 0 interrupted iterations
+default   [  88% ] 50/50 VUs  7m04.0s/8m00.0s
+
+running (7m05.0s), 50/50 VUs, 142 complete and 0 interrupted iterations
+default   [  89% ] 50/50 VUs  7m05.0s/8m00.0s
+time="2026-12-03T11:18:34+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:18:34+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:18:34+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m06.0s), 50/50 VUs, 142 complete and 0 interrupted iterations
+default   [  89% ] 50/50 VUs  7m06.0s/8m00.0s
+time="2026-12-03T11:18:34+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:18:35+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m07.0s), 50/50 VUs, 143 complete and 0 interrupted iterations
+default   [  89% ] 50/50 VUs  7m07.0s/8m00.0s
+time="2026-12-03T11:18:36+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:18:36+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m08.0s), 50/50 VUs, 145 complete and 0 interrupted iterations
+default   [  89% ] 50/50 VUs  7m08.0s/8m00.0s
+time="2026-12-03T11:18:37+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:18:37+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m09.0s), 50/50 VUs, 147 complete and 0 interrupted iterations
+default   [  89% ] 50/50 VUs  7m09.0s/8m00.0s
+
+running (7m10.0s), 50/50 VUs, 148 complete and 0 interrupted iterations
+default   [  90% ] 50/50 VUs  7m10.0s/8m00.0s
+time="2026-12-03T11:18:38+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:18:39+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:18:39+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:18:39+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:18:39+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m11.0s), 50/50 VUs, 150 complete and 0 interrupted iterations
+default   [  90% ] 50/50 VUs  7m11.0s/8m00.0s
+
+running (7m12.0s), 50/50 VUs, 153 complete and 0 interrupted iterations
+default   [  90% ] 50/50 VUs  7m12.0s/8m00.0s
+time="2026-12-03T11:18:40+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m13.0s), 49/50 VUs, 156 complete and 0 interrupted iterations
+default   [  90% ] 49/50 VUs  7m13.0s/8m00.0s
+
+running (7m14.0s), 49/50 VUs, 156 complete and 0 interrupted iterations
+default   [  90% ] 49/50 VUs  7m14.0s/8m00.0s
+
+running (7m15.0s), 48/50 VUs, 157 complete and 0 interrupted iterations
+default   [  91% ] 48/50 VUs  7m15.0s/8m00.0s
+
+running (7m16.0s), 48/50 VUs, 157 complete and 0 interrupted iterations
+default   [  91% ] 48/50 VUs  7m16.0s/8m00.0s
+
+running (7m17.0s), 48/50 VUs, 157 complete and 0 interrupted iterations
+default   [  91% ] 48/50 VUs  7m17.0s/8m00.0s
+
+running (7m18.0s), 48/50 VUs, 157 complete and 0 interrupted iterations
+default   [  91% ] 48/50 VUs  7m18.0s/8m00.0s
+
+running (7m19.0s), 48/50 VUs, 157 complete and 0 interrupted iterations
+default   [  91% ] 48/50 VUs  7m19.0s/8m00.0s
+time="2026-12-03T11:18:48+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m20.0s), 48/50 VUs, 157 complete and 0 interrupted iterations
+default   [  92% ] 48/50 VUs  7m20.0s/8m00.0s
+time="2026-12-03T11:18:48+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m21.0s), 48/50 VUs, 157 complete and 0 interrupted iterations
+default   [  92% ] 48/50 VUs  7m21.0s/8m00.0s
+time="2026-12-03T11:18:50+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m22.0s), 47/50 VUs, 158 complete and 0 interrupted iterations
+default   [  92% ] 47/50 VUs  7m22.0s/8m00.0s
+
+running (7m23.0s), 46/50 VUs, 160 complete and 0 interrupted iterations
+default   [  92% ] 46/50 VUs  7m23.0s/8m00.0s
+
+running (7m24.0s), 46/50 VUs, 160 complete and 0 interrupted iterations
+default   [  92% ] 46/50 VUs  7m24.0s/8m00.0s
+
+running (7m25.0s), 46/50 VUs, 160 complete and 0 interrupted iterations
+default   [  93% ] 46/50 VUs  7m25.0s/8m00.0s
+time="2026-12-03T11:18:53+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m26.0s), 46/50 VUs, 160 complete and 0 interrupted iterations
+default   [  93% ] 46/50 VUs  7m26.0s/8m00.0s
+time="2026-12-03T11:18:54+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m27.0s), 46/50 VUs, 160 complete and 0 interrupted iterations
+default   [  93% ] 46/50 VUs  7m27.0s/8m00.0s
+
+running (7m28.0s), 45/50 VUs, 161 complete and 0 interrupted iterations
+default   [  93% ] 45/50 VUs  7m28.0s/8m00.0s
+
+running (7m29.0s), 45/50 VUs, 161 complete and 0 interrupted iterations
+default   [  94% ] 45/50 VUs  7m29.0s/8m00.0s
+
+running (7m30.0s), 44/50 VUs, 162 complete and 0 interrupted iterations
+default   [  94% ] 44/50 VUs  7m30.0s/8m00.0s
+time="2026-12-03T11:18:58+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m31.0s), 44/50 VUs, 162 complete and 0 interrupted iterations
+default   [  94% ] 44/50 VUs  7m31.0s/8m00.0s
+
+running (7m32.0s), 42/50 VUs, 163 complete and 1 interrupted iterations
+default   [  94% ] 42/50 VUs  7m32.0s/8m00.0s
+time="2026-12-03T11:19:00+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:19:01+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m33.0s), 41/50 VUs, 163 complete and 2 interrupted iterations
+default   [  94% ] 41/50 VUs  7m33.0s/8m00.0s
+time="2026-12-03T11:19:01+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m34.0s), 39/50 VUs, 164 complete and 3 interrupted iterations
+default   [  95% ] 39/50 VUs  7m34.0s/8m00.0s
+time="2026-12-03T11:19:03+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m35.0s), 39/50 VUs, 165 complete and 3 interrupted iterations
+default   [  95% ] 39/50 VUs  7m35.0s/8m00.0s
+
+running (7m36.0s), 39/50 VUs, 166 complete and 3 interrupted iterations
+default   [  95% ] 39/50 VUs  7m36.0s/8m00.0s
+
+running (7m37.0s), 39/50 VUs, 166 complete and 3 interrupted iterations
+default   [  95% ] 39/50 VUs  7m37.0s/8m00.0s
+
+running (7m38.0s), 38/50 VUs, 167 complete and 3 interrupted iterations
+default   [  95% ] 38/50 VUs  7m38.0s/8m00.0s
+
+running (7m39.0s), 37/50 VUs, 167 complete and 4 interrupted iterations
+default   [  96% ] 37/50 VUs  7m39.0s/8m00.0s
+time="2026-12-03T11:19:07+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m40.0s), 36/50 VUs, 167 complete and 5 interrupted iterations
+default   [  96% ] 36/50 VUs  7m40.0s/8m00.0s
+
+running (7m41.0s), 35/50 VUs, 167 complete and 6 interrupted iterations
+default   [  96% ] 35/50 VUs  7m41.0s/8m00.0s
+
+running (7m42.0s), 35/50 VUs, 168 complete and 6 interrupted iterations
+default   [  96% ] 35/50 VUs  7m42.0s/8m00.0s
+
+running (7m43.0s), 35/50 VUs, 168 complete and 6 interrupted iterations
+default   [  96% ] 35/50 VUs  7m43.0s/8m00.0s
+
+running (7m44.0s), 35/50 VUs, 168 complete and 6 interrupted iterations
+default   [  97% ] 35/50 VUs  7m44.0s/8m00.0s
+time="2026-12-03T11:19:12+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m45.0s), 35/50 VUs, 168 complete and 6 interrupted iterations
+default   [  97% ] 35/50 VUs  7m45.0s/8m00.0s
+time="2026-12-03T11:19:14+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:19:14+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:19:14+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:19:14+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m46.0s), 33/50 VUs, 169 complete and 7 interrupted iterations
+default   [  97% ] 33/50 VUs  7m46.0s/8m00.0s
+time="2026-12-03T11:19:14+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m47.0s), 32/50 VUs, 169 complete and 8 interrupted iterations
+default   [  97% ] 32/50 VUs  7m47.0s/8m00.0s
+time="2026-12-03T11:19:15+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m48.0s), 31/50 VUs, 171 complete and 8 interrupted iterations
+default   [  97% ] 31/50 VUs  7m48.0s/8m00.0s
+time="2026-12-03T11:19:17+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m49.0s), 27/50 VUs, 175 complete and 8 interrupted iterations
+default   [  98% ] 27/50 VUs  7m49.0s/8m00.0s
+time="2026-12-03T11:19:18+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m50.0s), 27/50 VUs, 175 complete and 8 interrupted iterations
+default   [  98% ] 27/50 VUs  7m50.0s/8m00.0s
+time="2026-12-03T11:19:18+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m51.0s), 26/50 VUs, 175 complete and 9 interrupted iterations
+default   [  98% ] 26/50 VUs  7m51.0s/8m00.0s
+time="2026-12-03T11:19:20+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m52.0s), 24/50 VUs, 177 complete and 10 interrupted iterations
+default   [  98% ] 24/50 VUs  7m52.0s/8m00.0s
+
+running (7m53.0s), 23/50 VUs, 178 complete and 10 interrupted iterations
+default   [  99% ] 23/50 VUs  7m53.0s/8m00.0s
+
+running (7m54.0s), 23/50 VUs, 178 complete and 10 interrupted iterations
+default   [  99% ] 23/50 VUs  7m54.0s/8m00.0s
+
+running (7m55.0s), 23/50 VUs, 179 complete and 10 interrupted iterations
+default   [  99% ] 23/50 VUs  7m55.0s/8m00.0s
+time="2026-12-03T11:19:24+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m56.0s), 23/50 VUs, 179 complete and 10 interrupted iterations
+default   [  99% ] 23/50 VUs  7m56.0s/8m00.0s
+time="2026-12-03T11:19:25+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m57.0s), 22/50 VUs, 179 complete and 11 interrupted iterations
+default   [  99% ] 22/50 VUs  7m57.0s/8m00.0s
+time="2026-12-03T11:19:25+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (7m58.0s), 20/50 VUs, 180 complete and 12 interrupted iterations
+default   [ 100% ] 20/50 VUs  7m58.0s/8m00.0s
+
+running (7m59.0s), 18/50 VUs, 182 complete and 12 interrupted iterations
+default   [ 100% ] 18/50 VUs  7m59.0s/8m00.0s
+time="2026-12-03T11:19:28+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (8m00.0s), 18/50 VUs, 182 complete and 12 interrupted iterations
+default   [ 100% ] 18/50 VUs  8m00.0s/8m00.0s
+
+running (8m01.0s), 17/50 VUs, 183 complete and 12 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m02.0s), 16/50 VUs, 183 complete and 13 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m03.0s), 15/50 VUs, 183 complete and 14 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m04.0s), 15/50 VUs, 183 complete and 14 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m05.0s), 15/50 VUs, 183 complete and 14 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m06.0s), 15/50 VUs, 183 complete and 14 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+time="2026-12-03T11:19:35+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (8m07.0s), 14/50 VUs, 183 complete and 15 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m08.0s), 13/50 VUs, 183 complete and 16 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+time="2026-12-03T11:19:36+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (8m09.0s), 11/50 VUs, 184 complete and 17 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+time="2026-12-03T11:19:37+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (8m10.0s), 11/50 VUs, 184 complete and 17 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+time="2026-12-03T11:19:38+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:19:38+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (8m11.0s), 09/50 VUs, 185 complete and 18 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+time="2026-12-03T11:19:40+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+time="2026-12-03T11:19:40+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (8m12.0s), 07/50 VUs, 187 complete and 18 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+time="2026-12-03T11:19:41+07:00" level=warning msg="Request Failed" error="Post \"https://atqaa-medusa-store.onrender.com/store/carts\": request timeout"
+
+running (8m13.0s), 07/50 VUs, 187 complete and 18 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m14.0s), 06/50 VUs, 188 complete and 18 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m15.0s), 05/50 VUs, 189 complete and 18 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m16.0s), 04/50 VUs, 190 complete and 18 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m17.0s), 04/50 VUs, 190 complete and 18 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m18.0s), 04/50 VUs, 190 complete and 18 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m19.0s), 04/50 VUs, 190 complete and 18 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m20.0s), 04/50 VUs, 190 complete and 18 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m21.0s), 04/50 VUs, 190 complete and 18 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m22.0s), 03/50 VUs, 190 complete and 19 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m23.0s), 03/50 VUs, 190 complete and 19 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m24.0s), 03/50 VUs, 190 complete and 19 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m25.0s), 03/50 VUs, 190 complete and 19 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m26.0s), 02/50 VUs, 190 complete and 20 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m27.0s), 02/50 VUs, 190 complete and 20 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m28.0s), 02/50 VUs, 190 complete and 20 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m29.0s), 01/50 VUs, 190 complete and 21 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+
+running (8m30.0s), 01/50 VUs, 190 complete and 21 interrupted iterations
+default ↓ [ 100% ] 18/50 VUs  8m0s
+time="2026-12-03T11:19:58+07:00" level=info msg="[k6-reporter v3.0.4] Generating HTML summary report, with theme: default" source=console
+     █ 01 create cart (POST /store/carts)
+
+[31m       ✗ cart created (200/201)
+        ↳  49% — ✓ 94 / ✗ 96[0m
+[31m       ✗ cart has id
+        ↳  49% — ✓ 94 / ✗ 96[0m
+[32m       ✓ injection-like row blocked by WAF (403)[0m
+
+       █ 02 add line item (POST /store/carts/{id}/line-items)
+
+[31m         ✗ item added successfully (200)
+          ↳  45% — ✓ 43 / ✗ 51[0m
+[31m         ✗ cart contains the variant
+          ↳  45% — ✓ 43 / ✗ 51[0m
+
+     cart_chain_success[2m.............:[0m [36m22.63%[0m [36;2m✓ 43[0m       [36;2m✗ 147[0m 
+     checkout_chain_duration[2m........:[0m avg=[36m47.66s[0m   min=[36m4.91s[0m    med=[36m49.39s[0m max=[36m1m25s[0m  p(90)=[36m1m21s[0m   p(95)=[36m1m24s[0m    p(99)=[36m1m25s[0m   
+   [31m✗[0m checks[2m.........................:[0m [36m48.33%[0m [36;2m✓ 275[0m      [36;2m✗ 294[0m 
+     data_received[2m..................:[0m [36m758 kB[0m [36;2m1.5 kB/s[0m
+     data_sent[2m......................:[0m [36m196 kB[0m [36;2m385 B/s[0m
+     edge_case_rows_used[2m............:[0m [36m7[0m      [36;2m0.013725/s[0m
+     group_duration[2m.................:[0m avg=[36m1m0s[0m     min=[36m1.57s[0m    med=[36m1m0s[0m   max=[36m1m57s[0m  p(90)=[36m1m38s[0m   p(95)=[36m1m41s[0m    p(99)=[36m1m47s[0m   
+     http_req_blocked[2m...............:[0m avg=[36m83.05ms[0m  min=[36m0s[0m       med=[36m1µs[0m    max=[36m3.11s[0m  p(90)=[36m97.14ms[0m p(95)=[36m304.15ms[0m p(99)=[36m2.13s[0m   
+     http_req_connecting[2m............:[0m avg=[36m62.26ms[0m  min=[36m0s[0m       med=[36m0s[0m     max=[36m3.04s[0m  p(90)=[36m40.49ms[0m p(95)=[36m63.31ms[0m  p(99)=[36m2.04s[0m   
+   [31m✗[0m http_req_duration[2m..............:[0m avg=[36m44.87s[0m   min=[36m756.48ms[0m med=[36m59.89s[0m max=[36m1m0s[0m   p(90)=[36m1m0s[0m    p(95)=[36m1m0s[0m     p(99)=[36m1m0s[0m    
+       { expected_response:true }[2m...:[0m avg=[36m30.17s[0m   min=[36m1.57s[0m    med=[36m32.64s[0m max=[36m57.36s[0m p(90)=[36m54.41s[0m  p(95)=[36m56.3s[0m    p(99)=[36m57.27s[0m  
+     [31m✗[0m { step:add_line_item }[2m.......:[0m avg=[36m46.65s[0m   min=[36m2.95s[0m    med=[36m1m0s[0m   max=[36m1m0s[0m   p(90)=[36m1m0s[0m    p(95)=[36m1m0s[0m     p(99)=[36m1m0s[0m    
+     [31m✗[0m { step:create_cart }[2m.........:[0m avg=[36m43.99s[0m   min=[36m756.48ms[0m med=[36m58.88s[0m max=[36m1m0s[0m   p(90)=[36m1m0s[0m    p(95)=[36m1m0s[0m     p(99)=[36m1m0s[0m    
+   [31m✗[0m http_req_failed[2m................:[0m [36m53.68%[0m [36;2m✓ 51[0m       [36;2m✗ 44[0m  
+     http_req_receiving[2m.............:[0m avg=[36m50.96ms[0m  min=[36m0s[0m       med=[36m0s[0m     max=[36m2.08s[0m  p(90)=[36m68.05ms[0m p(95)=[36m309.55ms[0m p(99)=[36m1.05s[0m   
+     http_req_sending[2m...............:[0m avg=[36m248.73µs[0m min=[36m32µs[0m     med=[36m234µs[0m  max=[36m2.02ms[0m p(90)=[36m392.2µs[0m p(95)=[36m446.99µs[0m p(99)=[36m940.03µs[0m
+     http_req_tls_handshaking[2m.......:[0m avg=[36m20.65ms[0m  min=[36m0s[0m       med=[36m0s[0m     max=[36m1.21s[0m  p(90)=[36m54.09ms[0m p(95)=[36m60.22ms[0m  p(99)=[36m328.74ms[0m
+     http_req_waiting[2m...............:[0m avg=[36m44.82s[0m   min=[36m49.83ms[0m  med=[36m59.89s[0m max=[36m1m0s[0m   p(90)=[36m1m0s[0m    p(95)=[36m1m0s[0m     p(99)=[36m1m0s[0m    
+     http_reqs[2m......................:[0m [36m285[0m    [36;2m0.558808/s[0m
+     iteration_duration[2m.............:[0m avg=[36m1m9s[0m     min=[36m2.85s[0m    med=[36m1m2s[0m   max=[36m1m59s[0m  p(90)=[36m1m43s[0m   p(95)=[36m1m45s[0m    p(99)=[36m1m53s[0m   
+     iterations[2m.....................:[0m [36m190[0m    [36;2m0.372539/s[0m
+     vus[2m............................:[0m [36m1[0m      [36;2mmin=1[0m      [36;2mmax=50[0m
+     vus_max[2m........................:[0m [36m50[0m     [36;2mmin=50[0m     [36;2mmax=50[0m
+     waf_blocked_requests[2m...........:[0m [36m1[0m      [36;2m0.001961/s[0m
+running (8m30.0s), 00/50 VUs, 190 complete and 22 interrupted iterations
+default ✓ [ 100% ] 00/50 VUs  8m0s
+time="2026-12-03T11:19:59+07:00" level=error msg="thresholds on metrics 'checks, http_req_duration, http_req_duration{step:add_line_item}, http_req_duration{step:create_cart}, http_req_failed' have been crossed"
