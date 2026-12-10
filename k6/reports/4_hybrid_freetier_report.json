@@ -1,0 +1,431 @@
+{
+  "state": {
+    "isStdErrTTY": false,
+    "testRunDurationMs": 149297.488,
+    "isStdOutTTY": false
+  },
+  "metrics": {
+    "http_req_receiving": {
+      "contains": "time",
+      "values": {
+        "med": 6.508,
+        "max": 563.299,
+        "p(90)": 291.2962,
+        "p(95)": 352.50665,
+        "p(99)": 432.6195099999999,
+        "avg": 70.29900000000004,
+        "min": 0.073
+      },
+      "type": "trend"
+    },
+    "group_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 21737.7118915,
+        "min": 3048.400667,
+        "med": 20386.369541499997,
+        "max": 46989.446125,
+        "p(90)": 41376.719132900005,
+        "p(95)": 43178.78808125,
+        "p(99)": 46666.09121651
+      }
+    },
+    "browser_web_vital_inp": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 0,
+        "p(90)": 0,
+        "p(95)": 0,
+        "p(99)": 0,
+        "avg": 0,
+        "min": 0,
+        "med": 0
+      }
+    },
+    "http_req_tls_handshaking": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0,
+        "med": 0,
+        "max": 468.53,
+        "p(90)": 53.038100000000014,
+        "p(95)": 66.0895,
+        "p(99)": 239.81661999999977,
+        "avg": 15.283513513513514
+      }
+    },
+    "browser_web_vital_ttfb": {
+      "contains": "time",
+      "values": {
+        "p(99)": 2090.15,
+        "avg": 775.9499999998137,
+        "min": 291.5,
+        "med": 315.40000000037253,
+        "max": 2096,
+        "p(90)": 2037.5,
+        "p(95)": 2066.75
+      },
+      "type": "trend"
+    },
+    "browser_web_vital_cls": {
+      "values": {
+        "min": 0,
+        "med": 0,
+        "max": 0.0004341443379720052,
+        "p(90)": 0.00004341443379720061,
+        "p(95)": 0.0002387793858846027,
+        "p(99)": 0.0003950713475545247,
+        "avg": 0.00004341443379720052
+      },
+      "type": "trend",
+      "contains": "default"
+    },
+    "http_req_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 26547.365800000003,
+        "p(95)": 27755.238849999998,
+        "p(99)": 29975.632840000002,
+        "avg": 14085.147581081086,
+        "min": 102.41,
+        "med": 13241.24,
+        "max": 30097.829
+      }
+    },
+    "browser_http_req_failed": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0.07579462102689487,
+        "passes": 31,
+        "fails": 378
+      }
+    },
+    "iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 29,
+        "rate": 0.1942430538416025
+      }
+    },
+    "http_req_blocked": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 4519.473,
+        "p(90)": 99.501,
+        "p(95)": 148.29054999999974,
+        "p(99)": 1397.6360299999972,
+        "avg": 77.13847297297316,
+        "min": 0,
+        "med": 0.001
+      }
+    },
+    "vus": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 1,
+        "min": 0,
+        "max": 9
+      }
+    },
+    "http_reqs": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 74,
+        "rate": 0.49565468911305466
+      }
+    },
+    "data_sent": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 34733,
+        "rate": 232.6428961751855
+      }
+    },
+    "http_req_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 101.736,
+        "med": 13238.692,
+        "max": 30091.603,
+        "p(90)": 26540.9748,
+        "p(95)": 27748.532049999998,
+        "p(99)": 29952.66867,
+        "avg": 14014.609648648655
+      }
+    },
+    "browser_web_vital_fcp": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 12385.6,
+        "p(95)": 13508.8,
+        "p(99)": 14407.36,
+        "avg": 6819.2,
+        "min": 2492,
+        "med": 6442,
+        "max": 14632
+      },
+      "thresholds": {
+        "p(95)<3000": {
+          "ok": false
+        }
+      }
+    },
+    "checks": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 1,
+        "passes": 82,
+        "fails": 0
+      }
+    },
+    "data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 1614015,
+        "rate": 10810.731122281175
+      }
+    },
+    "browser_http_req_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 228.045,
+        "max": 14109.683,
+        "p(90)": 1770.5063998000003,
+        "p(95)": 2111.0801994000003,
+        "p(99)": 6304.184080999999,
+        "avg": 552.9512273520779,
+        "min": 0.009999
+      }
+    },
+    "browser_web_vital_lcp": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(99)": 15354.4,
+        "avg": 9595.733333333334,
+        "min": 3764,
+        "med": 10700,
+        "max": 15472,
+        "p(90)": 14438.4,
+        "p(95)": 14884
+      },
+      "thresholds": {
+        "p(95)<4000": {
+          "ok": false
+        }
+      }
+    },
+    "http_req_failed": {
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 74
+      },
+      "type": "rate"
+    },
+    "vus_max": {
+      "values": {
+        "value": 9,
+        "min": 9,
+        "max": 9
+      },
+      "type": "gauge",
+      "contains": "default"
+    },
+    "browser_data_sent": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "rate": 1582.9335320095943,
+        "count": 236328
+      }
+    },
+    "browser_data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 3773182,
+        "rate": 25272.910151040185
+      }
+    },
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(99)": 57169.06365952,
+        "avg": 42467.0492701724,
+        "min": 21801.839,
+        "med": 40604.39625,
+        "max": 57580.163416,
+        "p(90)": 53907.0774004,
+        "p(95)": 55418.6126664
+      }
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 0.202,
+        "max": 1.172,
+        "p(90)": 0.43900000000000006,
+        "p(95)": 0.5672499999999999,
+        "p(99)": 0.7551699999999996,
+        "avg": 0.2389324324324325,
+        "min": 0.033
+      }
+    },
+    "http_req_duration{scenario:api_load}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 26644.5766,
+        "p(95)": 27768.16795,
+        "p(99)": 29978.98068,
+        "avg": 14414.008250000006,
+        "min": 2482.108,
+        "med": 13645.895,
+        "max": 30097.829
+      },
+      "thresholds": {
+        "p(95)<1500": {
+          "ok": false
+        }
+      }
+    },
+    "http_req_connecting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(99)": 1235.9324799999974,
+        "avg": 61.70670270270271,
+        "min": 0,
+        "med": 0,
+        "max": 4050.246,
+        "p(90)": 42.873000000000005,
+        "p(95)": 48.7279
+      }
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 13241.24,
+        "max": 30097.829,
+        "p(90)": 26547.365800000003,
+        "p(95)": 27755.238849999998,
+        "p(99)": 29975.632840000002,
+        "avg": 14085.147581081086,
+        "min": 102.41
+      }
+    }
+  },
+  "setup_data": {
+    "handles": [
+      "classic-t-shirt",
+      "lenovo-idea-tab-v2",
+      "shirataki-noodles",
+      "japanese-shadowing-practice-book",
+      "winter-jacket",
+      "vr-headset-with-controller-virtual-reality-headset-3d-vr-headset-for-phone",
+      "playstation5-digital-edition-825gb",
+      "d-7000",
+      "lenovo-idea-tab-new",
+      "sweatshirt"
+    ],
+    "regionId": "reg_01M4BAM8S1CM467KDCWWDKVDWW",
+    "variantIds": [
+      "variant_01M7T2QC2RYP8ZY1K4HM3HW33M",
+      "variant_01M4MVDV2FNAESM0JNBPVD36NM",
+      "variant_01M7T5FT46TM5FBEE9CT0Y53BC"
+    ]
+  },
+  "root_group": {
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": [
+      {
+        "name": "API 1. Browse products",
+        "path": "::API 1. Browse products",
+        "id": "c4e67dd6b9f25c910216b569d6e08fd0",
+        "groups": [],
+        "checks": [
+          {
+            "path": "::API 1. Browse products::API products 200",
+            "id": "b0b57dfe6b618c46f1a439a059c48220",
+            "passes": 24,
+            "fails": 0,
+            "name": "API products 200"
+          }
+        ]
+      },
+      {
+        "path": "::API 2. Create cart and add item",
+        "id": "ff54dfa526dd0a958cc9a43ce78b963c",
+        "groups": [],
+        "checks": [
+          {
+            "fails": 0,
+            "name": "API cart created",
+            "path": "::API 2. Create cart and add item::API cart created",
+            "id": "44e8d67c7b2bbd13045b4c390f263953",
+            "passes": 24
+          },
+          {
+            "name": "API item added",
+            "path": "::API 2. Create cart and add item::API item added",
+            "id": "b768f7ca3cdf91ed09d98caa0de2a49f",
+            "passes": 24,
+            "fails": 0
+          }
+        ],
+        "name": "API 2. Create cart and add item"
+      }
+    ],
+    "checks": [
+      {
+        "name": "UI store page rendered products",
+        "path": "::UI store page rendered products",
+        "id": "4ddb25130cd0b179d8afb9978edc06f6",
+        "passes": 5,
+        "fails": 0
+      },
+      {
+        "fails": 0,
+        "name": "UI product page rendered",
+        "path": "::UI product page rendered",
+        "id": "c8b38a05bf4a146911836fb7fcc9ddf3",
+        "passes": 5
+      }
+    ]
+  },
+  "options": {
+    "summaryTrendStats": [
+      "avg",
+      "min",
+      "med",
+      "max",
+      "p(90)",
+      "p(95)",
+      "p(99)"
+    ],
+    "summaryTimeUnit": "",
+    "noColor": false
+  }
+}

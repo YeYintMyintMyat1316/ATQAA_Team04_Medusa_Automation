@@ -1,0 +1,380 @@
+{
+  "root_group": {
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": [
+      {
+        "groups": [],
+        "checks": [
+          {
+            "id": "10230692d8464943c829811e35cfcfd2",
+            "passes": 18,
+            "fails": 0,
+            "name": "products 200",
+            "path": "::1. Fetch product variants::products 200"
+          },
+          {
+            "name": "products listed",
+            "path": "::1. Fetch product variants::products listed",
+            "id": "ebe7e501b0dcaeb97c55c448c4e27ac2",
+            "passes": 18,
+            "fails": 0
+          }
+        ],
+        "name": "1. Fetch product variants",
+        "path": "::1. Fetch product variants",
+        "id": "288d789de94045b1142a2f3cc3364bcc"
+      },
+      {
+        "checks": [
+          {
+            "id": "25ea2f54aeb2fe8b4e7bf9f0063b8c88",
+            "passes": 18,
+            "fails": 0,
+            "name": "cart created",
+            "path": "::2. Create cart with Sprint 7 customer::cart created"
+          }
+        ],
+        "name": "2. Create cart with Sprint 7 customer",
+        "path": "::2. Create cart with Sprint 7 customer",
+        "id": "456d7bb3f013ad2b8f8620fafb183812",
+        "groups": []
+      },
+      {
+        "name": "3. Add items (quantity 1-3)",
+        "path": "::3. Add items (quantity 1-3)",
+        "id": "3e464c85f327c87656011f48b7e668e9",
+        "groups": [],
+        "checks": [
+          {
+            "name": "line item added",
+            "path": "::3. Add items (quantity 1-3)::line item added",
+            "id": "bc223ba5df76a4a1baf0887dfe1beaff",
+            "passes": 36,
+            "fails": 0
+          }
+        ]
+      },
+      {
+        "name": "4. Update shipping address & email",
+        "path": "::4. Update shipping address & email",
+        "id": "d095338293f949a90737648bd7de9952",
+        "groups": [],
+        "checks": [
+          {
+            "path": "::4. Update shipping address & email::cart updated",
+            "id": "b93e20bbc6e52659cc1d49f875159517",
+            "passes": 12,
+            "fails": 0,
+            "name": "cart updated"
+          },
+          {
+            "path": "::4. Update shipping address & email::address saved",
+            "id": "a68c9c347ab72239af09208dd17bb942",
+            "passes": 12,
+            "fails": 0,
+            "name": "address saved"
+          }
+        ]
+      },
+      {
+        "path": "::5. Fetch shipping options",
+        "id": "44001c99313f6ab2de5453143771e8f4",
+        "groups": [],
+        "checks": [
+          {
+            "name": "shipping options 200",
+            "path": "::5. Fetch shipping options::shipping options 200",
+            "id": "d2148d437cf368ee2958b1d37dadbfbb",
+            "passes": 9,
+            "fails": 0
+          },
+          {
+            "name": "at least one option",
+            "path": "::5. Fetch shipping options::at least one option",
+            "id": "e15bd08f8ffa0ede5264b6f13f66f41e",
+            "passes": 9,
+            "fails": 0
+          }
+        ],
+        "name": "5. Fetch shipping options"
+      }
+    ],
+    "checks": [],
+    "name": "",
+    "path": ""
+  },
+  "options": {
+    "summaryTrendStats": [
+      "avg",
+      "min",
+      "med",
+      "max",
+      "p(90)",
+      "p(95)",
+      "p(99)"
+    ],
+    "summaryTimeUnit": "",
+    "noColor": false
+  },
+  "state": {
+    "isStdOutTTY": false,
+    "isStdErrTTY": false,
+    "testRunDurationMs": 181306.321
+  },
+  "metrics": {
+    "data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 1462947,
+        "rate": 8068.924414389281
+      }
+    },
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 148145.4948037,
+        "p(95)": 148260.58546435,
+        "p(99)": 148352.65799287,
+        "avg": 135212.31891137498,
+        "min": 101518.732125,
+        "med": 143257.708104,
+        "max": 148375.676125
+      }
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0.035,
+        "med": 0.219,
+        "max": 0.494,
+        "p(90)": 0.36560000000000004,
+        "p(95)": 0.4231,
+        "p(99)": 0.44511999999999996,
+        "avg": 0.22071578947368414
+      }
+    },
+    "http_req_connecting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 49.96382105263157,
+        "min": 0,
+        "med": 0,
+        "max": 3052.752,
+        "p(90)": 43.050000000000004,
+        "p(95)": 48.572799999999994,
+        "p(99)": 1177.7668999999983
+      }
+    },
+    "vus": {
+      "values": {
+        "min": 0,
+        "max": 15,
+        "value": 1
+      },
+      "type": "gauge",
+      "contains": "default"
+    },
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "min": 15,
+        "max": 15,
+        "value": 15
+      }
+    },
+    "thae_g2_post_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 26532.552075757576,
+        "min": 1740.079,
+        "med": 32899.767,
+        "max": 47403.08,
+        "p(90)": 38051.7785,
+        "p(95)": 39202.32375,
+        "p(99)": 46785.2914
+      }
+    },
+    "http_req_blocked": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 3100.248,
+        "p(90)": 99.0982,
+        "p(95)": 110.02669999999999,
+        "p(99)": 1235.8519999999983,
+        "avg": 60.027326315789644,
+        "min": 0,
+        "med": 0.001
+      }
+    },
+    "thae_g2_get_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 508.684,
+        "med": 9599.135,
+        "max": 17802.738,
+        "p(90)": 11986.644,
+        "p(95)": 12448.941099999998,
+        "p(99)": 16448.97572,
+        "avg": 8388.282148148148
+      }
+    },
+    "http_req_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 20896.984136842104,
+        "min": 112.948,
+        "med": 17803.177,
+        "max": 47408.521,
+        "p(90)": 36862.703199999996,
+        "p(95)": 38844.4374,
+        "p(99)": 46510.631120000005
+      },
+      "thresholds": {
+        "p(95)<2000": {
+          "ok": false
+        }
+      }
+    },
+    "http_reqs": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 95,
+        "rate": 0.5239751128147374
+      }
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 20896.984136842104,
+        "min": 112.948,
+        "med": 17803.177,
+        "max": 47408.521,
+        "p(90)": 36862.703199999996,
+        "p(95)": 38844.4374,
+        "p(99)": 46510.631120000005
+      }
+    },
+    "http_req_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 338.0646,
+        "p(95)": 531.0672999999999,
+        "p(99)": 629.3462999999999,
+        "avg": 71.6350842105263,
+        "min": 0.059,
+        "med": 4.328,
+        "max": 773.077
+      }
+    },
+    "checks": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 1,
+        "passes": 132,
+        "fails": 0
+      }
+    },
+    "http_req_failed": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 95
+      },
+      "thresholds": {
+        "rate<0.02": {
+          "ok": true
+        }
+      }
+    },
+    "data_sent": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 54673,
+        "rate": 301.55043518863306
+      }
+    },
+    "http_req_tls_handshaking": {
+      "values": {
+        "max": 67.842,
+        "p(90)": 52.575,
+        "p(95)": 57.629799999999996,
+        "p(99)": 67.36354,
+        "avg": 9.403326315789474,
+        "min": 0,
+        "med": 0
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "http_req_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 17802.738,
+        "max": 47403.08,
+        "p(90)": 36856.856,
+        "p(95)": 38840.6711,
+        "p(99)": 46509.662639999995,
+        "avg": 20825.1283368421,
+        "min": 111.796
+      }
+    },
+    "iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 8,
+        "rate": 0.04412422002650421
+      }
+    },
+    "group_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 961.357916,
+        "med": 15347.503916,
+        "max": 70291.133,
+        "p(90)": 67768.36721720001,
+        "p(95)": 68872.990133,
+        "p(99)": 69880.42954642,
+        "avg": 26528.872816586667
+      }
+    }
+  },
+  "setup_data": {
+    "regionId": "reg_01M4BAM8S1CM467KDCWWDKVDWW",
+    "variantIds": [
+      "variant_01M7T2QC2RYP8ZY1K4HM3HW33M",
+      "variant_01M4MVDV2FNAESM0JNBPVD36NM",
+      "variant_01M7T5FT46TM5FBEE9CT0Y53BC"
+    ],
+    "handles": [
+      "classic-t-shirt",
+      "lenovo-idea-tab-v2",
+      "shirataki-noodles",
+      "japanese-shadowing-practice-book",
+      "winter-jacket",
+      "vr-headset-with-controller-virtual-reality-headset-3d-vr-headset-for-phone",
+      "playstation5-digital-edition-825gb",
+      "d-7000",
+      "lenovo-idea-tab-new",
+      "sweatshirt"
+    ]
+  }
+}
