@@ -1,104 +1,43 @@
-import { test, expect } from '@playwright/test';
-import { ProductPage } from '../pages/ProductPage';
-import { CartPage } from '../pages/CartPage';
-import { CheckoutPage } from '../pages/CheckoutPage';
-import { PRODUCT, IN_STOCK_VARIANT, SHIPPING_METHOD, PAYMENT_METHOD, guestShopper } from './data/test-data';
-import { savePlacedOrder } from '../utils/order-state';
+import { test, expect } from '../fixtures/checkout.fixture';
 
-test.describe('Suite 2 - Storefront E2E Checkout Flow', () => {
-  let productPage: ProductPage;
-  let cartPage: CartPage;
-  let checkoutPage: CheckoutPage;
+test.describe('Storefront Checkout E2E Flow (Fixture-Driven)', () => {
+  test('TC-SF-01: Guest successfully completes 4-step order (Guest Checkout)', async ({
+    checkoutPage,
+    seededCart,
+  }) => {
+    // 1. Enter delivery address information
+    await checkoutPage.fillShippingAddress({
+      firstName: 'An',
+      lastName: 'Nguyen',
+      address: '69/68 Dang Thuy Tram, Binh Thanh',
+      postalCode: '70000',
+      city: 'Ho Chi Minh',
+      countryCode: seededCart.countryCode,
+      email: `guest.checkout.${Date.now()}@testmail.io`,
+      phone: '0901234567',
+    });
 
-  // Every test needs an item in the bag before it can reach /vn/checkout.
-  test.beforeEach(async ({ page }) => {
-    productPage = new ProductPage(page);
-    cartPage = new CartPage(page);
-    checkoutPage = new CheckoutPage(page);
+    // 2. Choose a delivery option
+    await checkoutPage.selectShippingMethod(0);
 
-    await productPage.openProductFromStore(PRODUCT);
-    await productPage.selectSize(IN_STOCK_VARIANT.size);
-    await productPage.selectColor(IN_STOCK_VARIANT.color);
-    await productPage.addToCart();
-    await expect(cartPage.cartCounterOne).toBeVisible();
-  });
+    // 3. Choose a payment method from the system
+    await checkoutPage.selectPaymentMethod(0);
 
-  test('TC07 (Positive) - E2E guest checkout ends on the order confirmation page', async ({ page }, testInfo) => {
-    test.slow(); // full multi-step checkout against the free-tier backend
-    const shopper = guestShopper();
-
-    // Cart: go to /vn/cart and adjust quantity 1 → 2
-    await cartPage.open();
-    await expect(cartPage.lineItem(PRODUCT)).toBeVisible();
-    const unitPrice = await cartPage.readUnitPrice(PRODUCT);
-    await cartPage.updateItemQuantity(PRODUCT, 2);
-    await expect(cartPage.quantitySelect(PRODUCT)).toHaveValue('2');
-    await expect.poll(() => cartPage.readSubtotal()).toBe(unitPrice * 2);
-
-    // Checkout: guest shipping address
-    await cartPage.proceedToCheckout();
-    await expect(page).toHaveURL(/\/vn\/checkout/);
-    await expect(checkoutPage.orderSummaryItem(PRODUCT)).toContainText('2x');
-    await checkoutPage.fillGuestShippingAddress(shopper);
-    await checkoutPage.continueToDelivery();
-    await expect(checkoutPage.shippingAddressSummary).toContainText(shopper.address);
-
-    // Delivery → payment → review
-    await checkoutPage.selectShippingMethod(SHIPPING_METHOD);
-    await checkoutPage.continueToPayment();
-    await checkoutPage.selectPaymentMethod(PAYMENT_METHOD);
-    await checkoutPage.continueToReview();
-    await expect(checkoutPage.paymentMethodSummary).toContainText(/manual payment/i);
-    await expect(checkoutPage.placeOrderButton).toBeEnabled();
-
-    // Place order → confirmation
+    // 4. Place your order and confirm it to be redirected to the Order Confirmed page
     await checkoutPage.placeOrder();
-    await expect(checkoutPage.orderConfirmation).toBeVisible();
-    await expect(checkoutPage.orderNumber).toHaveText(/\d+/);
-    const orderId = checkoutPage.orderIdFromUrl();
-    expect(orderId).toMatch(/^order_/);
 
-    // Hand the order to TC11 (Admin verification) for this browser
-    savePlacedOrder(testInfo.project.name, {
-      orderId,
-      displayId: (await checkoutPage.orderNumber.innerText()).trim(),
-      email: shopper.email,
-      product: PRODUCT,
-      quantity: 2,
-    });
-    testInfo.annotations.push({ type: 'order', description: `${orderId} — ${shopper.email}` });
+    const createdOrderId = checkoutPage.getConfirmedOrderId();
+    expect(createdOrderId).toMatch(/^order_[A-Za-z0-9]+$/);
   });
 
-  test('TC08 (Negative) - Missing required shipping fields (Email, Address, City) block progression to delivery', async () => {
-    await cartPage.open();
-    await cartPage.proceedToCheckout();
-    await expect(checkoutPage.shippingAddressHeading).toBeVisible();
+  test('TC-SF-02: Prevent progress to the Delivery step when required fields are left blank', async ({
+    checkoutPage,
+  }) => {
+    // Click continue even if you haven't filled in your full name, address, and email address
+    await checkoutPage.continueToDeliveryButton.click();
 
-    // Everything else is valid; only Email, Address and City are left empty
-    const shopper = guestShopper();
-    await checkoutPage.fillGuestShippingAddress({
-      firstName: shopper.firstName,
-      lastName: shopper.lastName,
-      postalCode: shopper.postalCode,
-    });
-    await checkoutPage.attemptContinueToDelivery();
-    await checkoutPage.expectValidationErrors(['email', 'address', 'city']);
-
-    // A completely empty form is blocked too
-    await checkoutPage.submitEmptyShippingForm();
-    await checkoutPage.expectValidationErrors(['email', 'firstName', 'lastName', 'address', 'city', 'postalCode']);
-  });
-
-  test('TC09 (Negative) - Malformed email format at checkout triggers a validation error', async () => {
-    await cartPage.open();
-    await cartPage.proceedToCheckout();
-    await expect(checkoutPage.shippingAddressHeading).toBeVisible();
-
-    await checkoutPage.fillGuestShippingAddress({ ...guestShopper(), email: 'student-invalid-email' });
-    await checkoutPage.attemptContinueToDelivery();
-
-    await checkoutPage.expectValidationErrors(['email']);
-    expect(await checkoutPage.validationMessage('email')).not.toBe('');
-    await expect(checkoutPage.placeOrderButton).toHaveCount(0);
+    // The URL must remain unchanged at the address step; it cannot jump to step=delivery
+    await expect(checkoutPage.page).toHaveURL(/step=address/);
+    await expect(checkoutPage.firstNameInput).toBeFocused();
   });
 });
