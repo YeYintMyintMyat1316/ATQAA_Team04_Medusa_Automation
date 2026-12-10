@@ -1,3 +1,9 @@
+# Sprint 9 (MED-94) - CI/CD quality gate for the Medusa.js staging stack.
+# Three independent jobs; all three are required status checks on main (MED-97):
+#   api-tests  (MED-95)  Postman / Newman regression, data-driven (10 iterations)
+#   ui-tests   (MED-96)  Playwright E2E (Chromium) - storefront + admin
+#   perf-smoke (MED-96)  k6 smoke test (5 VUs x 20 s)
+# Secrets/URLs come only from the GitHub "staging" environment (never committed).
 name: ATQAA Testing Pipeline
 
 on:
@@ -7,35 +13,101 @@ on:
     branches: [main]
   workflow_dispatch:
 
+concurrency:
+  group: pipeline-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   api-tests:
     name: API Regression (Postman / Newman)
     runs-on: ubuntu-latest
+    environment: staging
+    timeout-minutes: 30
     env:
-      # The free Render staging server answers 2-6 s slower when called from GitHub-hosted runners
-      # (cold database, long network path). CI uses relaxed SLA limits so slow infrastructure does not
-      # block merges; local / graded runs keep the strict limits from Medusa_Staging_Env (2000 / 5000 ms).
+      MEDUSA_BACKEND_URL: ${{ secrets.MEDUSA_BACKEND_URL }}
+      MEDUSA_ADMIN_EMAIL: ${{ secrets.MEDUSA_ADMIN_EMAIL }}
+      MEDUSA_ADMIN_PASSWORD: ${{ secrets.MEDUSA_ADMIN_PASSWORD }}
+      # The free Render staging server answers 2-6 s slower from GitHub-hosted runners;
+      # CI uses relaxed SLA limits, local / graded runs keep the strict 2000 / 5000 ms.
       SLA_MS: "8000"
       SLA_WRITE_MS: "12000"
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-
-      - name: Install Newman + HTML Extra reporter
-        run: npm ci || npm install
-
+          cache: npm
+      - run: npm ci
       - name: Wake up Render staging server
         run: npm run warmup
-
       - name: Run Postman collection (DDT, 10 iterations)
         run: npm run test:api:ddt
-
       - name: Upload Newman reports and logs
-        if: always()
+        if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v4
         with:
           name: newman-reports
           path: reports/
+          retention-days: 30
+
+  ui-tests:
+    name: UI E2E (Playwright)
+    runs-on: ubuntu-latest
+    environment: staging
+    timeout-minutes: 45
+    env:
+      MEDUSA_BACKEND_URL: ${{ secrets.MEDUSA_BACKEND_URL }}
+      MEDUSA_STOREFRONT_URL: ${{ secrets.MEDUSA_STOREFRONT_URL }}
+      MEDUSA_PUBLISHABLE_KEY: ${{ secrets.MEDUSA_PUBLISHABLE_KEY }}
+      MEDUSA_ADMIN_EMAIL: ${{ secrets.MEDUSA_ADMIN_EMAIL }}
+      MEDUSA_ADMIN_PASSWORD: ${{ secrets.MEDUSA_ADMIN_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Install Playwright browser
+        run: npx playwright install --with-deps chromium
+      - name: Wake up Render staging server
+        run: npm run warmup
+      - name: Run Playwright tests (Chromium)
+        run: npx playwright test --project=chromium
+      - name: Upload Playwright report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 30
+
+  perf-smoke:
+    name: Performance Smoke (k6)
+    runs-on: ubuntu-latest
+    environment: staging
+    timeout-minutes: 10
+    env:
+      MEDUSA_BACKEND_URL: ${{ secrets.MEDUSA_BACKEND_URL }}
+      MEDUSA_PUBLISHABLE_KEY: ${{ secrets.MEDUSA_PUBLISHABLE_KEY }}
+      # Local SLA is P95 < 800 ms; from GitHub runners to the free Render tier the smoke P95 is several seconds
+      SMOKE_P95_MS: "6000"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Wake up Render staging server
+        run: node scripts/warmup.js
+      - uses: grafana/setup-k6-action@v1
+      - name: Run k6 smoke test
+        run: k6 run --summary-export=k6-smoke-summary.json k6/tests/k6_basic_smoke.ts
+      - name: Upload k6 summary
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: k6-smoke-summary
+          path: k6-smoke-summary.json
+          retention-days: 30

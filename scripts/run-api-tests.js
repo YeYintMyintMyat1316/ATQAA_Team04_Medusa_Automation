@@ -6,6 +6,7 @@
 //        node scripts/run-api-tests.js --ddt        (10 iterations from test_data_checkout.csv)
 //        node scripts/run-api-tests.js --synthetic  (MED-84: Sprint 7 synthetic customers,
 //              postman/data/medusa_synthetic_customers_newman.csv built by scripts/prepare_newman_dataset.py)
+try { require("dotenv").config(); } catch (e) { /* dotenv optional */ }
 const newman = require("newman");
 const fs = require("fs");
 const path = require("path");
@@ -37,6 +38,12 @@ const options = {
 const envVar = [];
 if (process.env.SLA_MS) envVar.push({ key: "slaMs", value: process.env.SLA_MS });
 if (process.env.SLA_WRITE_MS) envVar.push({ key: "slaWriteMs", value: process.env.SLA_WRITE_MS });
+// Admin credentials are never committed: they come from .env locally or the GitHub "staging" environment in CI
+if (process.env.MEDUSA_ADMIN_EMAIL) envVar.push({ key: "adminEmail", value: process.env.MEDUSA_ADMIN_EMAIL });
+if (process.env.MEDUSA_ADMIN_PASSWORD) envVar.push({ key: "adminPassword", value: process.env.MEDUSA_ADMIN_PASSWORD });
+if (!process.env.MEDUSA_ADMIN_EMAIL || !process.env.MEDUSA_ADMIN_PASSWORD) {
+  console.warn("WARNING: MEDUSA_ADMIN_EMAIL / MEDUSA_ADMIN_PASSWORD not set - admin requests will fail with 401.");
+}
 if (envVar.length) options.envVar = envVar;
 if (ddt) options.iterationData = path.join(root, "postman/data", dataFile);
 if (synthetic && !fs.existsSync(options.iterationData)) {

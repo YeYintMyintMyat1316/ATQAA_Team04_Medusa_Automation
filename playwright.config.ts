@@ -1,28 +1,24 @@
 import { defineConfig, devices } from '@playwright/test';
-import { STOREFRONT_URL, ADMIN_URL } from './playwright/utils/env';
+import 'dotenv/config';
 
-const storefrontSpecs = /(product-pom|checkout)\.spec\.ts/;
-const adminSpecs = /admin-order\.spec\.ts/;
-
+/**
+ * Secrets & URLs come only from process.env: .env locally, the GitHub "staging" environment in CI.
+ * See .env.example for the variables (MEDUSA_STOREFRONT_URL, MEDUSA_BACKEND_URL, MEDUSA_PUBLISHABLE_KEY,
+ * MEDUSA_ADMIN_EMAIL, MEDUSA_ADMIN_PASSWORD).
+ */
 export default defineConfig({
   testDir: './playwright/tests',
-
-  // Cloud timeouts (Vercel storefront + free-tier Render backend with 7–15s cold starts)
-  timeout: 60 * 1000,
-  expect: { timeout: 20 * 1000 },
-  retries: 1,
-
-  // Serial execution: avoids Render rate-limiting on POST /store/carts
+  // Cloud timeouts: Vercel storefront + free-tier Render backend (cold starts of 30-50 s)
+  timeout: 120 * 1000,
+  expect: { timeout: 15 * 1000 },
+  // Serial execution: avoids Render rate-limiting and keeps seeded carts/orders independent
   fullyParallel: false,
   workers: 1,
+  retries: process.env.CI ? 1 : 0,
   forbidOnly: !!process.env.CI,
-
-  reporter: [['html', { outputFolder: 'playwright-report', open: 'never' }], ['list']],
-
+  reporter: [['list'], ['html', { outputFolder: 'playwright-report', open: 'never' }], ['junit', { outputFile: 'test-results/junit.xml' }]],
   use: {
-    // Storefront baseURL: specs navigate to region paths such as /vn/store.
-    // The admin projects below override it with the Admin Portal baseURL.
-    baseURL: STOREFRONT_URL,
+    baseURL: process.env.MEDUSA_STOREFRONT_URL || 'https://atqaa-medusa-storefront.vercel.app/',
     actionTimeout: 30 * 1000,
     navigationTimeout: 45 * 1000,
     headless: true,
@@ -30,14 +26,8 @@ export default defineConfig({
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
   },
-
-  // One storefront project and one admin project per browser.
-  // The admin project depends on the storefront project, so TC07 (places the order)
-  // always runs before TC11 (verifies that order in Admin). Use --no-deps to skip that.
   projects: [
-    { name: 'chromium', testMatch: storefrontSpecs, use: { ...devices['Desktop Chrome'] } },
-    { name: 'chromium-admin', testMatch: adminSpecs, dependencies: ['chromium'], use: { ...devices['Desktop Chrome'], baseURL: ADMIN_URL } },
-    { name: 'firefox', testMatch: storefrontSpecs, use: { ...devices['Desktop Firefox'] } },
-    { name: 'firefox-admin', testMatch: adminSpecs, dependencies: ['firefox'], use: { ...devices['Desktop Firefox'], baseURL: ADMIN_URL } },
+    { name: 'chromium', use: { ...devices['Desktop Chrome'] } },
+    { name: 'firefox', use: { ...devices['Desktop Firefox'] } },
   ],
 });
