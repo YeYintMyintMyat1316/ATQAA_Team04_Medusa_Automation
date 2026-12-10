@@ -55,6 +55,9 @@ jobs:
     runs-on: ubuntu-latest
     environment: staging
     timeout-minutes: 45
+    # Runs after the API job, not alongside it: both on one free-tier server slow each other past the SLA.
+    needs: api-tests
+    if: ${{ !cancelled() }}
     env:
       MEDUSA_BACKEND_URL: ${{ secrets.MEDUSA_BACKEND_URL || vars.MEDUSA_BACKEND_URL }}
       MEDUSA_STOREFRONT_URL: ${{ secrets.MEDUSA_STOREFRONT_URL || vars.MEDUSA_STOREFRONT_URL }}
@@ -89,6 +92,8 @@ jobs:
     runs-on: ubuntu-latest
     environment: staging
     timeout-minutes: 10
+    needs: ui-tests
+    if: ${{ !cancelled() }}
     env:
       MEDUSA_BACKEND_URL: ${{ secrets.MEDUSA_BACKEND_URL || vars.MEDUSA_BACKEND_URL }}
       MEDUSA_PUBLISHABLE_KEY: ${{ secrets.MEDUSA_PUBLISHABLE_KEY || vars.MEDUSA_PUBLISHABLE_KEY }}
