@@ -65,7 +65,14 @@ function track(res) {
  * variants cause on add-to-cart).
  */
 export function flowSetup() {
-  const regionsRes = http.get(`${BASE_URL}/regions`, params('GET /store/regions'));
+  // Render's free tier can still be waking up / recovering (HTTP 502/503): retry for up to ~3 minutes
+  let regionsRes;
+  for (let attempt = 1; attempt <= 12; attempt++) {
+    regionsRes = http.get(`${BASE_URL}/regions`, Object.assign(params('GET /store/regions'), { timeout: '60s' }));
+    if (regionsRes.status === 200) break;
+    console.warn(`setup: GET /store/regions HTTP ${regionsRes.status}, retry ${attempt}/12 in 15 s`);
+    sleep(15);
+  }
   const regions = regionsRes.status === 200 ? regionsRes.json('regions') || [] : [];
   const region = regions.find((r) => (r.countries || []).some((c) => c.iso_2 === COUNTRY_CODE)) || regions[0];
   if (!region) throw new Error(`No region (HTTP ${regionsRes.status}). Check MEDUSA_BACKEND_URL / MEDUSA_PUBLISHABLE_KEY.`);
