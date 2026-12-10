@@ -1,0 +1,21 @@
+first_name,last_name,email,address_1,city,postal_code,country_code,item_qty,promo_code
+Ren,Takahashi,ren.takahashi.0894@example.org,75 Kawabata-dori,Sapporo,809-1337,vn,1,VIP20
+Trang,Dang,trang.dang.0601@example.com,519 Nguyen Hue Boulevard,Can Tho,648328,vn,1,WELCOME10
+Arjun,Ong,arjun.ong.0323@example.org,433 Orchard Road,Singapore,898152,vn,1,
+Trang,Do,trang.do.0526@example.com,499 Tran Hung Dao Street,Ho Chi Minh City,162239,vn,1,SUMMER15
+Camille,Leroy,camille.leroy.0509@example.org,931 Rue du Moulin,Paris,34586,vn,5,
+Sakura,Takahashi,sakura.takahashi.0266@example.org,716 Sakura-dori,Osaka,714-9782,vn,1,WELCOME10
+Nam,Ngo,nam.ngo.0740@example.org,759 Vo Van Tan Street,Da Nang,831646,vn,1,FREESHIP
+Mei,Tan,mei.tan.0157@example.com,236 Orchard Road,Singapore,486001,vn,2,BLACKFRIDAY25
+Emilia,Becker,emilia.becker.0449@example.com,762 Bahnhofstrasse,Berlin,07044,vn,1,WELCOME10
+Sophia,Lewis,sophia.lewis.0332@example.net,351 Oak Avenue,Riverside,51765,vn,3,
+Emilia,Becker,emilia.becker.0304@example.net,603 Bahnhofstrasse,Koln,48191,vn,1,VIP20
+Ravi,Tan,ravi.tan.0114@example.com,709 Orchard Road,Singapore,890108,vn,4,
+Olivia,Davis,olivia.davis.0862@example.net,760 Maple Street,Springfield,04005,vn,1,VIP20
+Leon,Wagner,leon.wagner.0390@example.org,704 Schulstrasse,Koln,00976,vn,3,WELCOME10
+Ming,Ng,ming.ng.0590@example.net,823 Serangoon Road,Singapore,740855,vn,1,
+Arjun,Rahman,arjun.rahman.0772@example.org,244 Tampines Avenue,Singapore,377316,vn,1,BLACKFRIDAY25
+Leon,Koch,leon.koch.0138@example.org,182 Lindenallee,Berlin,65582,vn,2,FREESHIP
+Vy,Hoang,vy.hoang.0684@example.org,7 Hai Ba Trung Street,Ha Noi,242074,vn,2,FREESHIP
+Ava,Brown,ava.brown.0714@example.org,350 Elm Drive,Fairview,49030,vn,2,
+Noah,Miller,noah.miller.0773@example.org,489 Elm Drive,Franklin,91097,vn,2,SUMMER15
