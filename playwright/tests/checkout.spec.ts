@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 import { ProductPage } from '../pages/ProductPage';
 import { CartPage } from '../pages/CartPage';
 import { CheckoutPage } from '../pages/CheckoutPage';
-import { PRODUCT, IN_STOCK_VARIANT, guestShopper } from './data/test-data';
+import { PRODUCT, IN_STOCK_VARIANT, SHIPPING_METHOD, PAYMENT_METHOD, guestShopper } from './data/test-data';
 import { savePlacedOrder } from '../utils/order-state';
 
 test.describe('Suite 2 - Storefront E2E Checkout Flow', () => {
@@ -44,9 +44,9 @@ test.describe('Suite 2 - Storefront E2E Checkout Flow', () => {
     await expect(checkoutPage.shippingAddressSummary).toContainText(shopper.address);
 
     // Delivery → payment → review
-    await checkoutPage.selectShippingMethod('Standard Shipping');
+    await checkoutPage.selectShippingMethod(SHIPPING_METHOD);
     await checkoutPage.continueToPayment();
-    await checkoutPage.selectPaymentMethod('Manual Payment');
+    await checkoutPage.selectPaymentMethod(PAYMENT_METHOD);
     await checkoutPage.continueToReview();
     await expect(checkoutPage.paymentMethodSummary).toContainText(/manual payment/i);
     await expect(checkoutPage.placeOrderButton).toBeEnabled();
