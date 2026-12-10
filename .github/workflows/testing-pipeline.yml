@@ -24,9 +24,9 @@ jobs:
     environment: staging
     timeout-minutes: 30
     env:
-      MEDUSA_BACKEND_URL: ${{ secrets.MEDUSA_BACKEND_URL }}
-      MEDUSA_ADMIN_EMAIL: ${{ secrets.MEDUSA_ADMIN_EMAIL }}
-      MEDUSA_ADMIN_PASSWORD: ${{ secrets.MEDUSA_ADMIN_PASSWORD }}
+      MEDUSA_BACKEND_URL: ${{ secrets.MEDUSA_BACKEND_URL || vars.MEDUSA_BACKEND_URL }}
+      MEDUSA_ADMIN_EMAIL: ${{ secrets.MEDUSA_ADMIN_EMAIL || vars.MEDUSA_ADMIN_EMAIL }}
+      MEDUSA_ADMIN_PASSWORD: ${{ secrets.MEDUSA_ADMIN_PASSWORD || vars.MEDUSA_ADMIN_PASSWORD }}
       # The free Render staging server answers 2-6 s slower from GitHub-hosted runners;
       # CI uses relaxed SLA limits, local / graded runs keep the strict 2000 / 5000 ms.
       SLA_MS: "8000"
@@ -56,11 +56,11 @@ jobs:
     environment: staging
     timeout-minutes: 45
     env:
-      MEDUSA_BACKEND_URL: ${{ secrets.MEDUSA_BACKEND_URL }}
-      MEDUSA_STOREFRONT_URL: ${{ secrets.MEDUSA_STOREFRONT_URL }}
-      MEDUSA_PUBLISHABLE_KEY: ${{ secrets.MEDUSA_PUBLISHABLE_KEY }}
-      MEDUSA_ADMIN_EMAIL: ${{ secrets.MEDUSA_ADMIN_EMAIL }}
-      MEDUSA_ADMIN_PASSWORD: ${{ secrets.MEDUSA_ADMIN_PASSWORD }}
+      MEDUSA_BACKEND_URL: ${{ secrets.MEDUSA_BACKEND_URL || vars.MEDUSA_BACKEND_URL }}
+      MEDUSA_STOREFRONT_URL: ${{ secrets.MEDUSA_STOREFRONT_URL || vars.MEDUSA_STOREFRONT_URL }}
+      MEDUSA_PUBLISHABLE_KEY: ${{ secrets.MEDUSA_PUBLISHABLE_KEY || vars.MEDUSA_PUBLISHABLE_KEY }}
+      MEDUSA_ADMIN_EMAIL: ${{ secrets.MEDUSA_ADMIN_EMAIL || vars.MEDUSA_ADMIN_EMAIL }}
+      MEDUSA_ADMIN_PASSWORD: ${{ secrets.MEDUSA_ADMIN_PASSWORD || vars.MEDUSA_ADMIN_PASSWORD }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -90,8 +90,8 @@ jobs:
     environment: staging
     timeout-minutes: 10
     env:
-      MEDUSA_BACKEND_URL: ${{ secrets.MEDUSA_BACKEND_URL }}
-      MEDUSA_PUBLISHABLE_KEY: ${{ secrets.MEDUSA_PUBLISHABLE_KEY }}
+      MEDUSA_BACKEND_URL: ${{ secrets.MEDUSA_BACKEND_URL || vars.MEDUSA_BACKEND_URL }}
+      MEDUSA_PUBLISHABLE_KEY: ${{ secrets.MEDUSA_PUBLISHABLE_KEY || vars.MEDUSA_PUBLISHABLE_KEY }}
       # Local SLA is P95 < 800 ms; from GitHub runners to the free Render tier the smoke P95 is several seconds
       SMOKE_P95_MS: "6000"
     steps:
