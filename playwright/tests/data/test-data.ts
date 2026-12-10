@@ -1,4 +1,5 @@
 import { ShippingAddress } from '../../pages/CheckoutPage';
+import { randomSyntheticCustomer } from '../../utils/synthetic-customers';
 
 export const PRODUCT = 'Classic T-Shirt';
 export const IN_STOCK_VARIANT = { size: 'M', color: 'White' };
@@ -6,14 +7,20 @@ export const IN_STOCK_VARIANT = { size: 'M', color: 'White' };
 export const SHIPPING_METHOD = 'Standard Delivery';
 export const PAYMENT_METHOD = 'Manual Payment';
 
-/** Fake guest shopper — the email is unique per run so the order is easy to find in Admin. */
+/**
+ * Guest shopper taken from the Sprint 7 synthetic dataset (MED-85).
+ * The email gets a "+run<timestamp>" tag so every order stays unique and easy to find in Admin (TC11),
+ * while name and address come straight from data/medusa_synthetic_customers_1k.csv.
+ */
 export function guestShopper(): ShippingAddress {
+  const c = randomSyntheticCustomer();
+  const [local, domain] = c.email.split('@');
   return {
-    email: `team04.qa+${Date.now()}@example.com`,
-    firstName: 'Team04',
-    lastName: 'Automation',
-    address: '123 Test Street',
-    city: 'Ho Chi Minh',
-    postalCode: '700000',
+    email: `${local}+run${Date.now()}@${domain}`,
+    firstName: c.firstName,
+    lastName: c.lastName,
+    address: c.address,
+    city: c.city,
+    postalCode: c.postalCode,
   };
 }

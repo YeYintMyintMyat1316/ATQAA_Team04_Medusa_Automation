@@ -9,7 +9,10 @@
     "test:api:ddt": "node scripts/run-api-tests.js --ddt",
     "test:api:ci": "npm run warmup && npm run test:api:ddt",
     "test:ui": "playwright test",
-    "test:ui:report": "playwright show-report"
+    "test:ui:report": "playwright show-report",
+    "data:newman": "python3 scripts/prepare_newman_dataset.py",
+    "test:api:synthetic": "npm run data:newman && node scripts/run-api-tests.js --synthetic",
+    "data:package": "python3 scripts/package_test_data.py"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",

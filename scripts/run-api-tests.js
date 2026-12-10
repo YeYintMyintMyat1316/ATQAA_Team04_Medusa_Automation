@@ -2,18 +2,22 @@
 //   reports/logs/newman_<timestamp>.log   - readable run log (every request + assertion + summary)
 //   reports/Team04_API_Automation_Report.html  - HTML Extra report
 //   reports/Team04_API_Automation_Report.json  - raw Newman JSON report
-// Usage: node scripts/run-api-tests.js          (1 iteration, default data)
-//        node scripts/run-api-tests.js --ddt    (10 iterations from test_data_checkout.csv)
+// Usage: node scripts/run-api-tests.js              (1 iteration, default data)
+//        node scripts/run-api-tests.js --ddt        (10 iterations from test_data_checkout.csv)
+//        node scripts/run-api-tests.js --synthetic  (MED-84: Sprint 7 synthetic customers,
+//              postman/data/medusa_synthetic_customers_newman.csv built by scripts/prepare_newman_dataset.py)
 const newman = require("newman");
 const fs = require("fs");
 const path = require("path");
 
-const ddt = process.argv.includes("--ddt");
+const synthetic = process.argv.includes("--synthetic");
+const ddt = synthetic || process.argv.includes("--ddt");
+const dataFile = synthetic ? "medusa_synthetic_customers_newman.csv" : "test_data_checkout.csv";
 const root = path.join(__dirname, "..");
 const stamp = new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19);
 const logDir = path.join(root, "reports", "logs");
 fs.mkdirSync(logDir, { recursive: true });
-const logFile = path.join(logDir, `newman_${stamp}${ddt ? "_ddt" : ""}.log`);
+const logFile = path.join(logDir, `newman_${stamp}${synthetic ? "_synthetic" : ddt ? "_ddt" : ""}.log`);
 const log = fs.createWriteStream(logFile);
 const line = (s = "") => log.write(`${new Date().toISOString()}  ${s}\n`);
 
@@ -24,7 +28,7 @@ const options = {
   reporter: {
     htmlextra: {
       export: path.join(root, "reports/Team04_API_Automation_Report.html"),
-      title: `Team04 Medusa API Automation Report${ddt ? " (DDT)" : ""}`,
+      title: `Team04 Medusa API Automation Report${synthetic ? " (DDT - Sprint 7 synthetic customers)" : ddt ? " (DDT)" : ""}`,
     },
     json: { export: path.join(root, "reports/Team04_API_Automation_Report.json") },
   },
@@ -34,9 +38,13 @@ const envVar = [];
 if (process.env.SLA_MS) envVar.push({ key: "slaMs", value: process.env.SLA_MS });
 if (process.env.SLA_WRITE_MS) envVar.push({ key: "slaWriteMs", value: process.env.SLA_WRITE_MS });
 if (envVar.length) options.envVar = envVar;
-if (ddt) options.iterationData = path.join(root, "postman/data/test_data_checkout.csv");
+if (ddt) options.iterationData = path.join(root, "postman/data", dataFile);
+if (synthetic && !fs.existsSync(options.iterationData)) {
+  console.error(`Missing ${path.relative(root, options.iterationData)} - run: python3 scripts/prepare_newman_dataset.py`);
+  process.exit(1);
+}
 
-line(`=== Team04 Medusa API run started | mode: ${ddt ? "DDT (test_data_checkout.csv)" : "single run"} ===`);
+line(`=== Team04 Medusa API run started | mode: ${ddt ? `DDT (${dataFile})` : "single run"} ===`);
 line(`Collection : ${path.basename(options.collection)}`);
 line(`Environment: ${path.basename(options.environment)}`);
 line(`SLA        : GET < ${process.env.SLA_MS || "env slaMs (2000)"} ms, POST/DELETE < ${process.env.SLA_WRITE_MS || "env slaWriteMs (5000)"} ms`);
