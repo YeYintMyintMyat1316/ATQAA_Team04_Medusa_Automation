@@ -1,5 +1,6 @@
 import { Page, Locator } from '@playwright/test';
 import { AdminBasePage } from './AdminBasePage';
+import { SERVER_TIMEOUT } from '../fixtures/timeouts';
 
 export type OrderPaymentStatus = 'Awaiting' | 'Authorized' | 'Captured' | 'Canceled';
 export type OrderFulfillmentStatus =
@@ -80,12 +81,12 @@ export class AdminOrderPage extends AdminBasePage{
 
   async gotoOrdersList(): Promise<void> {
     await this.page.goto(`${this.baseUrl}/app/orders`, { waitUntil: 'domcontentloaded' });
-    await this.orderRows.first().waitFor({ state: 'visible', timeout: 20000 });
+    await this.orderRows.first().waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
   }
 
   async gotoOrderDetail(orderId: string): Promise<void> {
     await this.page.goto(`${this.baseUrl}/app/orders/${orderId}`, { waitUntil: 'domcontentloaded' });
-    await this.orderHeading.waitFor({ state: 'visible', timeout: 20000 });
+    await this.orderHeading.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
   }
 
   // =========================================================================
@@ -125,13 +126,13 @@ export class AdminOrderPage extends AdminBasePage{
     await this.searchInput.press('Enter');
 
     const targetRow = this.orderRows.filter({ hasText: keyword }).first();
-    await targetRow.waitFor({ state: 'visible', timeout: 15000 });
+    await targetRow.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
     await targetRow.click();
-    await this.orderHeading.waitFor({ state: 'visible', timeout: 15000 });
+    await this.orderHeading.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
   }
 
   async capturePayment(): Promise<void> {
-    await this.capturePaymentButton.waitFor({ state: 'visible', timeout: 15000 });
+    await this.capturePaymentButton.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
     await this.capturePaymentButton.click();
 
     if (await this.confirmDialogButton.isVisible({ timeout: 3000 }).catch(() => false)) {
@@ -147,7 +148,7 @@ export class AdminOrderPage extends AdminBasePage{
     await this.getCardMenuButton(heading).click();
 
     const menuItem = this.page.getByRole('menuitem', { name: menuItemPattern }).first();
-    await menuItem.waitFor({ state: 'visible', timeout: 10000 });
+    await menuItem.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
     await menuItem.click();
   }
 
@@ -163,7 +164,7 @@ export class AdminOrderPage extends AdminBasePage{
     }
 
     const dialog = this.page.getByRole('dialog');
-    await dialog.waitFor({ state: 'visible', timeout: 10000 });
+    await dialog.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
 
     // 2. Chỉ chọn Location nếu ô Location đang ở trạng thái trống ("Select location")
     // (Tránh click lại khi đã có sẵn kho hàng để không làm reset form Shipping method)
@@ -202,7 +203,7 @@ export class AdminOrderPage extends AdminBasePage{
 
     // 5. Nhấn nút "Create Fulfillment" và đợi modal đóng hoàn toàn
     await dialog.getByRole('button', { name: /^create fulfillment$/i }).click();
-    await dialog.waitFor({ state: 'hidden', timeout: 15000 });
+    await dialog.waitFor({ state: 'hidden', timeout: SERVER_TIMEOUT });
   }
 
   /**
@@ -219,7 +220,7 @@ export class AdminOrderPage extends AdminBasePage{
     }
 
     const dialog = this.page.getByRole('dialog');
-    await dialog.waitFor({ state: 'visible', timeout: 10000 });
+    await dialog.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
 
     // 1. Bấm trực tiếp nút "Add tracking number" (tận dụng cơ chế tự động chờ ổn định của Playwright)
     const addTrackingButton = dialog.getByRole('button', { name: /add tracking number/i });
@@ -227,12 +228,12 @@ export class AdminOrderPage extends AdminBasePage{
 
     // 2. Đợi ô nhập mã vận đơn hiện ra và điền giá trị
     const trackingInput = dialog.getByRole('textbox').first();
-    await trackingInput.waitFor({ state: 'visible', timeout: 10000 });
+    await trackingInput.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
     await trackingInput.fill(trackingNumber);
 
     // 3. Nhấn Save và đợi hộp thoại đóng hoàn toàn
     await dialog.getByRole('button', { name: /^save$/i }).click();
-    await dialog.waitFor({ state: 'hidden', timeout: 15000 });
+    await dialog.waitFor({ state: 'hidden', timeout: SERVER_TIMEOUT });
   }
 
   /**
@@ -251,10 +252,10 @@ export class AdminOrderPage extends AdminBasePage{
   }
 
   async cancelOrder(): Promise<void> {
-    await this.headerActionsButton.waitFor({ state: 'visible', timeout: 10000 });
+    await this.headerActionsButton.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
     await this.headerActionsButton.click();
 
-    await this.cancelOrderMenuItem.waitFor({ state: 'visible', timeout: 10000 });
+    await this.cancelOrderMenuItem.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
     await this.cancelOrderMenuItem.click();
 
     if (await this.confirmDialogButton.isVisible({ timeout: 3000 }).catch(() => false)) {

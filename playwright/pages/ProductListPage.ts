@@ -1,5 +1,6 @@
-import { Page, Locator } from '@playwright/test';
+import { Page, Locator, expect } from '@playwright/test';
 import { BasePage } from './BasePage';
+import { SERVER_TIMEOUT } from '../fixtures/timeouts';
 
 export class ProductPage extends BasePage {
   // Locators for product listing and product detail elements
@@ -50,7 +51,7 @@ export class ProductPage extends BasePage {
     await this.openCatalog(countryCode);
 
     const productLink = this.page.getByRole('link', { name: new RegExp(productName, 'i') }).first();
-    await productLink.waitFor({ state: 'visible', timeout: 20000 });
+    await productLink.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
     await productLink.click();
   }
 
@@ -88,7 +89,8 @@ export class ProductPage extends BasePage {
   * @throws {Error} Throws an error if the specified variation is out of stock or all products are out of stock.
   */
   async addItemToCart(options?: Record<string, string>): Promise<void> {
-    await this.addToCartButton.waitFor({ state: 'visible' });
+    await this.addToCartButton.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
+    await this.waitForProductActionsReady();
 
         if (options && Object.keys(options).length > 0) {
       // Case 1: The user specifically specifies the variant they want to purchase
@@ -108,9 +110,26 @@ export class ProductPage extends BasePage {
       }
     }
 
+    // Selecting an option updates the URL (?v_id=...) through a client-side navigation. Clicking
+    // "Add to cart" while that navigation is still pending leaves the add request hanging, so wait for it.
+    if ((await this.optionGroups.count()) > 0) {
+      await this.page.waitForURL(/[?&]v_id=/, { timeout: SERVER_TIMEOUT });
+    }
+    await expect(this.addToCartButton).toBeEnabled({ timeout: SERVER_TIMEOUT });
+
     // At this point, the button is definitely enabled and displays "Add to cart"
     await this.addToCartButton.click();
     await this.header.waitForCartNotEmpty();
+  }
+
+  /**
+   * The storefront first renders a placeholder of the product actions (all options disabled, button
+   * "Out of stock") while prices load on the server. Wait until the real, interactive panel is shown,
+   * otherwise the variant search below would wrongly conclude that nothing is in stock.
+   */
+  async waitForProductActionsReady(): Promise<void> {
+    if ((await this.optionGroups.count()) === 0) return; // single-variant product: no option buttons
+    await expect(this.optionGroups.first().getByRole('button').first()).toBeEnabled({ timeout: SERVER_TIMEOUT });
   }
 
   /**
@@ -137,7 +156,7 @@ export class ProductPage extends BasePage {
       .filter({ hasText: new RegExp(`^${optionValue}$`, 'i') })
       .first();
 
-    await optionBtn.waitFor({ state: 'visible', timeout: 15000 });
+    await optionBtn.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
     await optionBtn.click();
   }
 

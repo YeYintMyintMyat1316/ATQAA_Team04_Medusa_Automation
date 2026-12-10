@@ -1,5 +1,6 @@
 import {Page, Locator} from '@playwright/test';
 import { AdminSidebarComponent } from '../components/AdminSidebarComponent';
+import { SERVER_TIMEOUT } from '../fixtures/timeouts';
 
 export class AdminBasePage {
   readonly page: Page;
@@ -35,7 +36,7 @@ export class AdminBasePage {
    * Wait for the admin page to finish loading basic data (loading skeleton status ends)
    */
   async waitForAdminPageLoaded(): Promise<void> {
-    await this.page.waitForLoadState('networkidle', { timeout: 20000 }).catch(() => {
+    await this.page.waitForLoadState('networkidle', { timeout: SERVER_TIMEOUT }).catch(() => {
       // Ignore any background polling connections to avoid crashing the test
     });
   }

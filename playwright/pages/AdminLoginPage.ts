@@ -1,5 +1,6 @@
 import { Page, Locator } from '@playwright/test';
 import { BasePage } from './BasePage';
+import { SERVER_TIMEOUT } from '../fixtures/timeouts';
 
 export class AdminLoginPage extends BasePage {
   readonly adminUrl: string;
@@ -42,7 +43,7 @@ export class AdminLoginPage extends BasePage {
       );
     }
 
-    await this.emailInput.waitFor({ state: 'visible', timeout: 30 * 1000 });
+    await this.emailInput.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
     await this.emailInput.fill(email);
     await this.passwordInput.fill(password);
     await this.signInButton.click();

@@ -1,6 +1,7 @@
 import { test as base, expect, request, APIRequestContext, BrowserContextOptions } from '@playwright/test';
 import { AdminLoginPage } from '../pages/AdminLoginPage';
 import { AdminOrderPage } from '../pages/AdminOrderPage';
+import { SERVER_TIMEOUT } from './timeouts';
 
 const BACKEND_URL = process.env.MEDUSA_BACKEND_URL || 'https://atqaa-medusa-store.onrender.com';
 const PUBLISHABLE_KEY = process.env.MEDUSA_PUBLISHABLE_KEY;
@@ -281,7 +282,7 @@ export const test = base.extend<TestFixtures, WorkerFixtures>({
         const loginPage = new AdminLoginPage(page);
         await loginPage.goto();
         await loginPage.login(ADMIN_EMAIL, ADMIN_PASSWORD);
-        await expect(page).toHaveURL(/\/app\/orders/, { timeout: 30 * 1000 });
+        await expect(page).toHaveURL(/\/app\/orders/, { timeout: SERVER_TIMEOUT });
 
         // Trích xuất toàn bộ cookies & localStorage sau khi đăng nhập thành công
         const state = await context.storageState();
@@ -301,7 +302,7 @@ export const test = base.extend<TestFixtures, WorkerFixtures>({
   // Test Fixture 1: Mở thẳng trang Admin Orders mà không cần nhập lại email/password
   adminOrderPage: async ({ page }, use) => {
     await page.goto('/app/orders');
-    await expect(page).toHaveURL(/\/app\/orders/, { timeout: 15 * 1000 });
+    await expect(page).toHaveURL(/\/app\/orders/, { timeout: SERVER_TIMEOUT });
 
     const orderPage = new AdminOrderPage(page);
     await use(orderPage);
