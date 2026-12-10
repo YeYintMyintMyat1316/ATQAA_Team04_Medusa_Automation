@@ -9,8 +9,8 @@ import 'dotenv/config';
 export default defineConfig({
   testDir: './playwright/tests',
   // Cloud timeouts: Vercel storefront + free-tier Render backend (cold starts of 30-50 s)
-  timeout: 120 * 1000,
-  expect: { timeout: 15 * 1000 },
+  timeout: 4 * 60 * 1000,
+  expect: { timeout: 30 * 1000 },
   // Serial execution: avoids Render rate-limiting and keeps seeded carts/orders independent
   fullyParallel: false,
   workers: 1,
@@ -19,8 +19,8 @@ export default defineConfig({
   reporter: [['list'], ['html', { outputFolder: 'playwright-report', open: 'never' }], ['junit', { outputFile: 'test-results/junit.xml' }]],
   use: {
     baseURL: process.env.MEDUSA_STOREFRONT_URL || 'https://atqaa-medusa-storefront.vercel.app/',
-    actionTimeout: 30 * 1000,
-    navigationTimeout: 45 * 1000,
+    actionTimeout: 60 * 1000,
+    navigationTimeout: 90 * 1000,
     headless: true,
     trace: 'on-first-retry',
     screenshot: 'only-on-failure',

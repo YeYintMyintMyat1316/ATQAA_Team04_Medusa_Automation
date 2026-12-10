@@ -2,6 +2,7 @@ import { test, expect, cancelOrdersViaApi } from '../fixtures/adminOrder.fixture
 import { ProductPage } from '../pages/ProductListPage';
 import { CheckoutPage } from '../pages/CheckoutPage';
 import { AdminOrderPage } from '../pages/AdminOrderPage';
+import { SERVER_TIMEOUT } from '../fixtures/timeouts';
 
 test.describe('Full UI End-to-End Smoke Suite (Storefront -> Medusa Admin)', () => {
   // Store the newly created order ID from Stage 1 for automatic cleanup in afterEach
@@ -23,7 +24,7 @@ test.describe('Full UI End-to-End Smoke Suite (Storefront -> Medusa Admin)', () 
     context,
   }) => {
     // Allow 90 seconds for cross-application interactions between Storefront (Vercel) and Admin (Render)
-    test.setTimeout(90 * 1000);
+    test.setTimeout(6 * 60 * 1000); // storefront checkout + admin capture on the free tier
 
     const customerEmail = `smoke.e2e.${Date.now()}@testmail.io`;
 
@@ -79,7 +80,7 @@ test.describe('Full UI End-to-End Smoke Suite (Storefront -> Medusa Admin)', () 
         // 2. Assert order data synced accurately from Storefront
         await expect(adminTab).toHaveURL(new RegExp(`/app/orders/${createdOrderId}`));
         await expect(adminOrderPage.getCustomerEmailLocator(customerEmail)).toBeVisible({
-          timeout: 15 * 1000,
+          timeout: SERVER_TIMEOUT,
         });
         await expect(adminOrderPage.summarySectionHeading).toBeVisible();
         await expect(adminOrderPage.getFulfillmentStatusLocator('Not fulfilled')).toBeVisible();
@@ -87,7 +88,7 @@ test.describe('Full UI End-to-End Smoke Suite (Storefront -> Medusa Admin)', () 
         // 3. Capture payment and confirm status updates to Captured
         await adminOrderPage.capturePayment();
         await expect(adminOrderPage.getPaymentStatusLocator('Captured')).toBeVisible({
-          timeout: 15 * 1000,
+          timeout: SERVER_TIMEOUT,
         });
       } finally {
         await adminTab.close();

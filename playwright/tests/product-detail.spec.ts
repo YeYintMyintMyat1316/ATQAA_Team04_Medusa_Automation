@@ -1,4 +1,5 @@
 import { test, expect } from '../fixtures/product.fixture';
+import { SERVER_TIMEOUT } from '../fixtures/timeouts';
 
 test.describe('Storefront Product Detail Page (PDP) E2E Suite', () => {
   // =========================================================================
@@ -20,7 +21,7 @@ test.describe('Storefront Product Detail Page (PDP) E2E Suite', () => {
       // Assert: Check the displayed URL, product title, and price
       await expect(page).toHaveURL(new RegExp(`/vn/products/${targetProduct.handle}`));
       await expect(page.getByRole('heading', { name: targetProduct.title, exact: false }).first()).toBeVisible({
-        timeout: 15000,
+        timeout: SERVER_TIMEOUT,
       });
       await expect(page.getByTestId('product-price').first()).toBeVisible();
     });
@@ -66,7 +67,7 @@ test.describe('Storefront Product Detail Page (PDP) E2E Suite', () => {
       }
 
       // Assert: The "Add to cart" button must be visible and allow you to click to purchase
-      await expect(productPage.addToCartButton).toBeVisible({ timeout: 15000 });
+      await expect(productPage.addToCartButton).toBeVisible({ timeout: SERVER_TIMEOUT });
       await expect(productPage.addToCartButton).toBeEnabled();
     });
   });
@@ -93,7 +94,7 @@ test.describe('Storefront Product Detail Page (PDP) E2E Suite', () => {
       }
 
       // Assert: The "Add to cart" button has changed to "Out of Stock" and is now disabled
-      await expect(productPage.outOfStockButton).toBeVisible({ timeout: 15000 });
+      await expect(productPage.outOfStockButton).toBeVisible({ timeout: SERVER_TIMEOUT });
       await expect(productPage.outOfStockButton).toBeDisabled();
     });
 
@@ -109,13 +110,16 @@ test.describe('Storefront Product Detail Page (PDP) E2E Suite', () => {
       // Arrange
       await productPage.gotoProduct(catalogData.unmanagedProduct.handle, 'vn');
 
-      // Act: Select the non-inventory-managed variant
-      for (const opt of catalogData.unmanagedVariant.options || []) {
-        await productPage.selectVariantOption(opt.value);
+      // Act: Select the non-inventory-managed variant. The storefront only renders option buttons
+      // when a product has more than one variant (single-variant products are pre-selected).
+      if ((catalogData.unmanagedProduct.variants?.length ?? 0) > 1) {
+        for (const opt of catalogData.unmanagedVariant.options || []) {
+          await productPage.selectVariantOption(opt.value);
+        }
       }
 
       // Assert: The "Add to cart" button is always lit and allows you to make a purchase
-      await expect(productPage.addToCartButton).toBeVisible({ timeout: 15000 });
+      await expect(productPage.addToCartButton).toBeVisible({ timeout: SERVER_TIMEOUT });
       await expect(productPage.addToCartButton).toBeEnabled();
     });
   });
@@ -138,7 +142,7 @@ test.describe('Storefront Product Detail Page (PDP) E2E Suite', () => {
       await productPage.addItemToCart();
 
       // Assert: Check the shopping cart icon on the header bar to show the quantity (1)
-      await expect(productPage.header.navCartLink).toContainText('(1)', { timeout: 15000 });
+      await expect(productPage.header.navCartLink).toContainText('(1)', { timeout: SERVER_TIMEOUT });
     });
 
     test('TC-PDP-07: Verify adding specific product variant (Size & Color) to cart', async ({
@@ -167,7 +171,7 @@ test.describe('Storefront Product Detail Page (PDP) E2E Suite', () => {
       await productPage.addItemToCart(targetVariant);
 
       // Assert: Check the number of carts in the Header to update to (1)
-      await expect(productPage.header.navCartLink).toContainText('(1)', { timeout: 15000 });
+      await expect(productPage.header.navCartLink).toContainText('(1)', { timeout: SERVER_TIMEOUT });
     });
 
     test('TC-PDP-08: Verify adding the same variant twice increments quantity to 2', async ({

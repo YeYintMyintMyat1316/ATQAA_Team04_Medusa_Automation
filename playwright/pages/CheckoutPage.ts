@@ -1,4 +1,5 @@
 import { Page, Locator, expect } from '@playwright/test';
+import { SERVER_TIMEOUT } from '../fixtures/timeouts';
 
 export interface ShippingAddressData {
   firstName: string;
@@ -109,7 +110,7 @@ export class CheckoutPage {
   async goto(countryCode = 'vn') {
     const baseUrl = process.env.MEDUSA_STOREFRONT_URL || 'https://atqaa-medusa-storefront.vercel.app';
     await this.page.goto(`${baseUrl}/${countryCode}/checkout?step=address`);
-    await expect(this.firstNameInput).toBeVisible({ timeout: 20000 });
+    await expect(this.firstNameInput).toBeVisible({ timeout: SERVER_TIMEOUT });
   }
 
   /**
@@ -133,7 +134,7 @@ export class CheckoutPage {
     }
 
     await this.continueToDeliveryButton.click();
-    await expect(this.page).toHaveURL(/step=delivery/, { timeout: 15000 });
+    await expect(this.page).toHaveURL(/step=delivery/, { timeout: SERVER_TIMEOUT });
   }
 
   /**
@@ -141,12 +142,12 @@ export class CheckoutPage {
    */
   async selectShippingMethod(index = 0) {
     const option = this.deliveryOptionRadios.nth(index);
-    await expect(option).toBeVisible({ timeout: 15000 });
+    await expect(option).toBeVisible({ timeout: SERVER_TIMEOUT });
     await option.click();
 
-    await expect(this.continueToPaymentButton).toBeEnabled({ timeout: 10000 });
+    await expect(this.continueToPaymentButton).toBeEnabled({ timeout: SERVER_TIMEOUT });
     await this.continueToPaymentButton.click();
-    await expect(this.page).toHaveURL(/step=payment/, { timeout: 15000 });
+    await expect(this.page).toHaveURL(/step=payment/, { timeout: SERVER_TIMEOUT });
   }
 
   /**
@@ -154,23 +155,23 @@ export class CheckoutPage {
    */
   async selectPaymentMethod(index = 0) {
     const paymentOption = this.paymentOptionRadios.nth(index);
-    await expect(paymentOption).toBeVisible({ timeout: 15000 });
+    await expect(paymentOption).toBeVisible({ timeout: SERVER_TIMEOUT });
     await paymentOption.click();
 
-    await expect(this.continueToReviewButton).toBeEnabled({ timeout: 10000 });
+    await expect(this.continueToReviewButton).toBeEnabled({ timeout: SERVER_TIMEOUT });
     await this.continueToReviewButton.click();
-    await expect(this.page).toHaveURL(/step=review/, { timeout: 15000 });
+    await expect(this.page).toHaveURL(/step=review/, { timeout: SERVER_TIMEOUT });
   }
 
   /**
    * Step 4: Confirm your order and wait for the Order Confirmed page
    */
   async placeOrder() {
-    await expect(this.placeOrderButton).toBeEnabled({ timeout: 15000 });
+    await expect(this.placeOrderButton).toBeEnabled({ timeout: SERVER_TIMEOUT });
     await this.placeOrderButton.click();
 
-    await expect(this.page).toHaveURL(/\/order\/order_.*\/confirmed/, { timeout: 25000 });
-    await expect(this.orderConfirmationHeading).toBeVisible({ timeout: 15000 });
+    await expect(this.page).toHaveURL(/\/order\/order_.*\/confirmed/, { timeout: SERVER_TIMEOUT });
+    await expect(this.orderConfirmationHeading).toBeVisible({ timeout: SERVER_TIMEOUT });
   }
 
   /**

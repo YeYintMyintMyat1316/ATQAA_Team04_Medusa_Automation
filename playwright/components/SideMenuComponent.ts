@@ -1,4 +1,5 @@
 import { Locator, Page } from '@playwright/test';
+import { SERVER_TIMEOUT } from '../fixtures/timeouts';
 
 export class SideMenuComponent {
   readonly page: Page;
@@ -24,7 +25,7 @@ export class SideMenuComponent {
    */
   async open(): Promise<void> {
     await this.page.getByTestId('nav-menu-button').click();
-    await this.drawerContainer.waitFor({ state: 'visible', timeout: 10000 });
+    await this.drawerContainer.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
   }
 
   /**
@@ -32,7 +33,7 @@ export class SideMenuComponent {
    */
   async close(): Promise<void> {
     await this.closeButton.click();
-    await this.drawerContainer.waitFor({ state: 'hidden', timeout: 10000 });
+    await this.drawerContainer.waitFor({ state: 'hidden', timeout: SERVER_TIMEOUT });
   }
 
   /**

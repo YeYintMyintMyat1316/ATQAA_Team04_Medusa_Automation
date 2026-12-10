@@ -1,6 +1,7 @@
 import { Page, Locator } from '@playwright/test';
 import { CartDrawerComponent } from './CartDrawerComponent';
 import { SideMenuComponent } from './SideMenuComponent';
+import { SERVER_TIMEOUT } from '../fixtures/timeouts';
 
 export class HeaderComponent {
   readonly page: Page;
@@ -42,7 +43,7 @@ export class HeaderComponent {
    * Wait until the cart badge in the header updates to the expected item count
    * (Uses locator.waitFor instead of expect() to comply with Zero-Assertion POM)
    */
-  async waitForCartCount(expectedCount: number, timeout = 15000): Promise<void> {
+  async waitForCartCount(expectedCount: number, timeout = SERVER_TIMEOUT): Promise<void> {
     await this.navCartLink
       .filter({ hasText: new RegExp(String.raw`\(${expectedCount}\)`) })
       .waitFor({ state: 'visible', timeout });
@@ -50,7 +51,7 @@ export class HeaderComponent {
 
   async openSideMenu(): Promise<void> {
     await this.menuButton.click();
-    await this.sideMenu.drawerContainer.waitFor({ state: 'visible', timeout: 10000 });
+    await this.sideMenu.drawerContainer.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
   }
 
   async openCartDropdownByHover(): Promise<void> {
@@ -67,7 +68,7 @@ export class HeaderComponent {
    * Wait until the cart badge in the header displays at least 1 item (e.g., "Cart (1)").
    * Uses locator.waitFor() instead of expect() to keep Component classes assertion-free.
    */
-  async waitForCartNotEmpty(timeout = 15000): Promise<void> {
+  async waitForCartNotEmpty(timeout = SERVER_TIMEOUT): Promise<void> {
     await this.navCartLink
       .filter({ hasText: /cart \([1-9]\d*\)/i })
       .waitFor({ state: 'visible', timeout });

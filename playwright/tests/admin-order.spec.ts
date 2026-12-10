@@ -1,4 +1,5 @@
 import { test, expect } from '../fixtures/adminOrder.fixture';
+import { SERVER_TIMEOUT } from '../fixtures/timeouts';
 
 test.describe('Medusa Admin Order Lifecycle E2E', () => {
   test('TC-AD-01: Verify seeded storefront order details sync accurately in Admin', async ({
@@ -26,20 +27,20 @@ test.describe('Medusa Admin Order Lifecycle E2E', () => {
 
     // 1. Capture Payment & Assert
     await adminOrderPage.capturePayment();
-    await expect(adminOrderPage.getPaymentStatusLocator('Captured')).toBeVisible({ timeout: 15000 });
+    await expect(adminOrderPage.getPaymentStatusLocator('Captured')).toBeVisible({ timeout: SERVER_TIMEOUT });
 
     // 2. Create Fulfillment & Assert
     await adminOrderPage.createFulfillment();
-    await expect(adminOrderPage.getFulfillmentStatusLocator('Fulfilled')).toBeVisible({ timeout: 15000 });
+    await expect(adminOrderPage.getFulfillmentStatusLocator('Fulfilled')).toBeVisible({ timeout: SERVER_TIMEOUT });
 
     // 3. Mark as Shipped & Assert
     await adminOrderPage.markAsShipped(trackingCode);
-    await expect(adminOrderPage.getTrackingNumberLocator(trackingCode)).toBeVisible({ timeout: 15000 });
+    await expect(adminOrderPage.getTrackingNumberLocator(trackingCode)).toBeVisible({ timeout: SERVER_TIMEOUT });
     await expect(adminOrderPage.getFulfillmentStatusLocator('Shipped')).toBeVisible();
 
     // 4. Mark as Delivered & Assert
     await adminOrderPage.markAsDelivered();
-    await expect(adminOrderPage.getFulfillmentStatusLocator('Delivered')).toBeVisible({ timeout: 15000 });
+    await expect(adminOrderPage.getFulfillmentStatusLocator('Delivered')).toBeVisible({ timeout: SERVER_TIMEOUT });
   });
 
   test('TC-AD-03: Verify partial fulfillment for multi-quantity order', async ({
@@ -55,7 +56,7 @@ test.describe('Medusa Admin Order Lifecycle E2E', () => {
 
     // Assert: Trạng thái chuyển sang Partially fulfilled
     await expect(adminOrderPage.getFulfillmentStatusLocator('Partially fulfilled')).toBeVisible({
-      timeout: 15000,
+      timeout: SERVER_TIMEOUT,
     });
   });
 
@@ -69,6 +70,6 @@ test.describe('Medusa Admin Order Lifecycle E2E', () => {
     await adminOrderPage.cancelOrder();
 
     // Assert
-    await expect(adminOrderPage.getPaymentStatusLocator('Canceled')).toBeVisible({ timeout: 15000 });
+    await expect(adminOrderPage.getPaymentStatusLocator('Canceled')).toBeVisible({ timeout: SERVER_TIMEOUT });
   });
 });

@@ -1,5 +1,6 @@
 import { Page, Locator } from '@playwright/test';
 import { BasePage } from './BasePage';
+import { SERVER_TIMEOUT } from '../fixtures/timeouts';
 
 export class ProductPage extends BasePage {
   // Locators for product listing and product detail elements
@@ -50,7 +51,7 @@ export class ProductPage extends BasePage {
     await this.openCatalog(countryCode);
 
     const productLink = this.page.getByRole('link', { name: new RegExp(productName, 'i') }).first();
-    await productLink.waitFor({ state: 'visible', timeout: 20000 });
+    await productLink.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
     await productLink.click();
   }
 
@@ -137,7 +138,7 @@ export class ProductPage extends BasePage {
       .filter({ hasText: new RegExp(`^${optionValue}$`, 'i') })
       .first();
 
-    await optionBtn.waitFor({ state: 'visible', timeout: 15000 });
+    await optionBtn.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
     await optionBtn.click();
   }
 

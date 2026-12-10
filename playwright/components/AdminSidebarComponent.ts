@@ -1,4 +1,5 @@
 import { Locator, Page } from '@playwright/test';
+import { SERVER_TIMEOUT } from '../fixtures/timeouts';
 
 export class AdminSidebarComponent {
   readonly page: Page;
@@ -31,7 +32,7 @@ export class AdminSidebarComponent {
    * Navigate to the Orders management page (/app/orders)
    */
   async goToOrders(): Promise<void> {
-    await this.ordersLink.waitFor({ state: 'visible', timeout: 15000 });
+    await this.ordersLink.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
     await this.ordersLink.click();
   }
 
@@ -39,7 +40,7 @@ export class AdminSidebarComponent {
    * Navigate to the Products catalog page (/app/products)
    */
   async goToProducts(): Promise<void> {
-    await this.productsLink.waitFor({ state: 'visible', timeout: 15000 });
+    await this.productsLink.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
     await this.productsLink.click();
   }
 
@@ -47,7 +48,7 @@ export class AdminSidebarComponent {
    * Navigate to the Inventory management page (/app/inventory)
    */
   async goToInventory(): Promise<void> {
-    await this.inventoryLink.waitFor({ state: 'visible', timeout: 15000 });
+    await this.inventoryLink.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
     await this.inventoryLink.click();
   }
 
@@ -55,7 +56,7 @@ export class AdminSidebarComponent {
    * Navigate to the Customers management page (/app/customers)
    */
   async goToCustomers(): Promise<void> {
-    await this.customersLink.waitFor({ state: 'visible', timeout: 15000 });
+    await this.customersLink.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
     await this.customersLink.click();
   }
 
@@ -63,7 +64,7 @@ export class AdminSidebarComponent {
    * Navigate to the Promotions page (/app/promotions)
    */
   async goToPromotions(): Promise<void> {
-    await this.promotionsLink.waitFor({ state: 'visible', timeout: 15000 });
+    await this.promotionsLink.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
     await this.promotionsLink.click();
   }
 
@@ -71,7 +72,7 @@ export class AdminSidebarComponent {
    * Navigate to the Store Settings page (/app/settings)
    */
   async goToSettings(): Promise<void> {
-    await this.settingsLink.waitFor({ state: 'visible', timeout: 15000 });
+    await this.settingsLink.waitFor({ state: 'visible', timeout: SERVER_TIMEOUT });
     await this.settingsLink.click();
   }
 }
